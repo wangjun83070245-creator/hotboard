@@ -1,39 +1,15 @@
 {
-  "gh:4lwayz/portwatch-vi": {
+  "gh:anomalyco/opencode-rune": {
     "engine": "zh-v1",
-    "generated_at": "2026-11-25T09:20:39+09:00",
-    "src_hash": "2b37f3f895973307f5f392c5d39956673de37cfbbcb15073176833a55b939283",
-    "summary": "GTA VI能在PC上运行了吗？社区重编译与模拟进展的每日更新追踪器"
-  },
-  "gh:afk-surf/xnulinux": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "6a1f4682ef24fe2910a60b10f3e70e9a0411ec3f996c120187623a4006f3ed40",
-    "summary": "把XNU作为可加载内核模块放进Linux（arm64的macOS兼容层）"
-  },
-  "gh:alesha-pro/llm.asm": {
-    "engine": "zh-v1",
-    "generated_at": "2026-11-28T09:16:23+09:00",
-    "src_hash": "d55dc3b712bbafa0006a3e6eaf8efeaa36d2ffb7fe961e6cc97c9fef45669f31",
-    "summary": "100%纯x86-64汇编：Qwen3-0.6B推理12 KB、系统22 KB、训练32 KB"
-  },
-  "gh:anomalyco/openmono": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "b781fe13ff6497495b8e4135fb3950149d4c7fb7af6a5732ac4403b89fc5b508",
-    "summary": "代码与终端用等宽字体，90种样式，含连字，SIL OFL 1.1"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4d047f6b81f2955d8f9105b0f7a3c0f54016b42b74147d116fdf993ff165593a",
+    "summary": "OpenCode（Rune）桌面客户端和可嵌入的Rune会话库"
   },
   "gh:automatic1111/stable-diffusion-webui": {
     "engine": "zh-v1",
     "generated_at": "2026-11-15T23:33:05+09:00",
     "src_hash": "01b569c355e00917f9a119b4b93d29085120f9e94a59de02758bcb97fe29f4b5",
     "summary": "Stable Diffusion 的网页操作界面"
-  },
-  "gh:baarai/artex": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "4a7001ab27d423bb6a4198fd9b92d96e7b25c45e46e047215d032a78a4ea5fe5",
-    "summary": "AI自主渗透测试系统，自托管，Autumn-27/ARTEX社区延续版，AGPL-3.0"
   },
   "gh:baidu/unlimited-svg": {
     "engine": "zh-v1",
@@ -58,6 +34,18 @@
     "generated_at": "2026-11-29T09:17:49+09:00",
     "src_hash": "ba6f6c566b9f4337b56b8304eb9b8576d2387d66a34d5402ee93b43801ea6eb6",
     "summary": "100x技能：把提示词变成形式化验证的生产级代码"
+  },
+  "gh:deeix-ai/cpui": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "91c73bc702a9a61a856aad5e9b590930e85089a9af7968d672268680f8461ca7",
+    "summary": "用Rust编写、在CPU上渲染的原生桌面应用"
+  },
+  "gh:dimitrifourny/vibeos": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b252e96f399c8d08f9a5aeb975a7a85a7821592c06829d3103bffa1adc5055ec",
+    "summary": "完全由大模型编写的Rust arm64操作系统，带桌面，内核739 KiB"
   },
   "gh:el4cteo/fast-anything": {
     "engine": "zh-v1",
@@ -119,17 +107,29 @@
     "src_hash": "5ce73c3557efeb972b9214305cf159af86e4d64761b612889b0e709a84df4917",
     "summary": "《侠盗猎车手VI》：带玩家前往受佛罗里达启发的虚构州Leonida"
   },
+  "gh:gta-vl-port-pc/.github": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8c3bd43ca67b25c338d842611af18dcae5522c9449068dbd57bfd6496e8e0604",
+    "summary": "《GTA VI》相关：莱昂尼达州与罪恶城的游戏介绍"
+  },
+  "gh:hsgod/ps5-fpsunlocker-gta6": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d2c7301f1478fe2038746209687573aaaa63d66ed4c670f84e73e67aa2d910f6",
+    "summary": "在越狱PS5上解锁帧率并探索罪恶城的工具ViceTuner"
+  },
   "gh:immortal-protocols/lastbook": {
     "engine": "zh-v1",
     "generated_at": "2026-11-23T09:17:57+09:00",
     "src_hash": "d8466e4013a12dbf0a43be027f360c2c834fb8e79459ec86c77f7483b4678d62",
     "summary": "离线知识 AI、地图和视频，用于生存与重建"
   },
-  "gh:imxieyi/kernarium": {
+  "gh:infisical/infisical": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-03T09:18:46+09:00",
-    "src_hash": "27f3f68e63df8b34dc8ed16fa76f8c4dae0c7472391a3ea338e2c3b6cfa6966e",
-    "summary": "在iOS上原生运行真实Linux内核"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5b3aac76dc07aa749fbeb1eb95c3496aa058d80311f90246acddc4dc77c2b023",
+    "summary": "开源的密钥、证书、访问权限和AI智能体安全管理平台"
   },
   "gh:ink-q/agy-fast": {
     "engine": "zh-v1",
@@ -155,17 +155,17 @@
     "src_hash": "9d817076feb5f62dc7743a3b95827a51de86dda90c0d85b85f9a090116db2c0a",
     "summary": "快速美观、从不让你等待的Windows文件管理器，用Rust和GPUI构建"
   },
-  "gh:laravel/go": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "24a9658080bdd844b9eceee56b4379fd015160e38bfd558fc10ebda699e0ea48",
-    "summary": "面向大型应用的全栈Web框架Laravel Go"
-  },
   "gh:leonxlnx/taste-skill": {
     "engine": "zh-v1",
     "generated_at": "2026-12-01T09:24:26+09:00",
     "src_hash": "4df70089be2cffd3eeea38b37740d7f02a09fe168b1b4dfdda5f06840535454e",
     "summary": "给编码智能体“品味”的技能：艺术指导、参考图和浏览器检查，而非千篇一律的AI页面"
+  },
+  "gh:luka0x12/lyra": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c339143def649389a2fd3d426f887ce4519c444c310bab780ca28f560e66e2f4",
+    "summary": "在单张RTX 3060 Ti上用6.4B词元从零训练的326M参数Transformer"
   },
   "gh:margelo/nitro-ui": {
     "engine": "zh-v1",
@@ -209,11 +209,23 @@
     "src_hash": "5a7d870e3f1476cf6e31b04d99bcbb5af603cf4bad4db035db139730fc50a7e0",
     "summary": "本地优先的桌面工作区，持久 AI 队友，支持 Codex、Claude、Grok"
   },
+  "gh:nihui/h3-ncnn-vulkan": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2887b7a6b3c613146eb2024a5b11fe8530b5f8152900c1707b1299ef7a9e80ad",
+    "summary": "MiniMax-H3的ncnn Vulkan实现，用于视频和音频生成"
+  },
   "gh:nullmoth/daisy": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "223b32816af27392b721a45246ec580d5f1aa90bc5d0f53693911a218c8121eb",
     "summary": "把Windows程序、旧32位Mac应用和VST插件改写成64位Mac应用"
+  },
+  "gh:okimesem1983/blender-ai-mcp-addon": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "057b9bda2ddc59e32852c92075732af65ee9ac80fd85f8f729dc336a738c8f50",
+    "summary": "Blender的3D AI助手和MCP服务器，支持多种模型"
   },
   "gh:omonkeyz/xbox-emulator": {
     "engine": "zh-v1",
@@ -233,11 +245,11 @@
     "src_hash": "d30e1eee1b5588666e34dbb32fbcd97a3b3ab16d96e40c2d2ede1ed506189782",
     "summary": "编译成WebAssembly的真正Linux内核，不到一秒启动到命令行"
   },
-  "gh:readmet3xt-lab/foxhound": {
+  "gh:ramitalab/ruta-ciberseguridad": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-03T09:18:46+09:00",
-    "src_hash": "a0107523602d65e454a58a88b396aa0d6cad83b7ed70b6a1682eaec98e2ad2db",
-    "summary": "在Windows运行Xbox Series程序的兼容层，Direct3D 12转PC，仅测1款游戏"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c5c1ad2d37eb75d93cb0754cb122d05e9928d9492acb3b281d01bd7495864569",
+    "summary": "西班牙语网络安全学习路线，从零到蓝队，含防御工具包"
   },
   "gh:reukix/reloc": {
     "engine": "zh-v1",
@@ -245,17 +257,23 @@
     "src_hash": "c355539dde93d410e707db59a990cbc5fe232d0cc257a35f51dc004ff27037b9",
     "summary": "iOS配件级定位模拟器（iAP2 / MFi-v3 / NMEA）"
   },
-  "gh:rmvdesi/obsidian-prism": {
+  "gh:rinbayconra1977/mit-institute-free-ai-api": {
     "engine": "zh-v1",
-    "generated_at": "2026-11-27T09:19:35+09:00",
-    "src_hash": "9fd4f3c4c67641358e1075f74e5fd667ead84ec9f9f39ebf7a50cd4237844c6a",
-    "summary": "Antigravity的光学界面、512K浅水瓶与弹簧动效（GPL-3.0）"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d4031324b2886ba646a7cef2a22e87f601238ae85ede5f3a79793826f380fbe2",
+    "summary": "通过统一接口使用多种顶级模型的免费AI API"
   },
   "gh:sandbar-developer/victory-sandbar": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "9e6f2322c7e11928a59bd2b621892d072cfcef4519649ba21b75dad067f394f0",
     "summary": "VIctory延续项目：在PC上用D3D12运行Xbox Series游戏的内存模型"
+  },
+  "gh:sarvarbekabdupattoyev/dictator-win": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "56e99ca18f55f95ffadfceabe6c677c24a75bc306536c4d323274d1f37b32aa2",
+    "summary": "Windows版Dictator：在你电脑上代你打字的AI智能体"
   },
   "gh:seearms/keystone": {
     "engine": "zh-v1",
@@ -275,6 +293,12 @@
     "src_hash": "ccd9622403c8c2c731a672f44954bede991f6846ba5487c978ce82fed749482a",
     "summary": "用你自己的订阅运行一队机器人（如 Claude Code、Grok、Codex），支持桌面、手机和…"
   },
+  "gh:tauricresearch/tradingagents": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "6620276e4d5381fdc13b4fd45055bce5999fd0f613cff0a6b337b6265cacf797",
+    "summary": "TradingAgents：迈向智能体式金融研究"
+  },
   "gh:tyr0nsur/darner": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -286,6 +310,12 @@
     "generated_at": "2026-12-04T09:17:17+09:00",
     "src_hash": "2ffa43fb16d297ab376a847b8d82359905fc0b7c61f0533f077a7d446ab038c4",
     "summary": "知名品牌设计系统的DESIGN.md合集，让编程智能体生成匹配UI"
+  },
+  "gh:vrongithub/rustcord": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bcf6a72a4ae3c5bd3755bb9ce4527bfcf97e1cc3cc11c70b5fb66406d77290b5",
+    "summary": "用Rust编写的轻量原生Discord客户端，无Electron"
   },
   "gh:wangdev0/ebti": {
     "engine": "zh-v1",
@@ -320,10 +350,10 @@
   },
   "news:id:08af30a5a5": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-05T09:20:52+09:00",
-    "src_hash": "6be32e5a3ef26381ea292a4213c29e2a7a9b8fe81da2451aa0b02f73df4c63ea",
-    "summary": "官方称俄罗斯核中心发生严重事故，五人死亡",
-    "title": "官方称俄罗斯核中心发生严重事故，五人死亡"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7db05510f8985dbd6b7c77a3644dcf03dbead93b4d34ae0c971dc5cfd1a02c91",
+    "summary": "俄罗斯核中心爆炸致5人死亡，官员称",
+    "title": "俄罗斯核中心爆炸致5人死亡，官员称"
   },
   "news:id:0a777a7e04": {
     "engine": "zh-v1",
@@ -338,6 +368,34 @@
     "src_hash": "6e698f9ff9d584e003f7a648922eb4113bd9cbb39ddc2d88e677d400de5f5ef8",
     "summary": "公园委员将审议向SpaceX出售博卡奇卡公园",
     "title": "公园委员将审议向SpaceX出售博卡奇卡公园"
+  },
+  "news:id:0c4b36751f": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5be83b41b883f5edfb5b39d90ea3ecff73652fa2bb22179f22fc2c908537c07f",
+    "summary": "NBC新闻采访走红故障后的聊天机器人“AI Emma”",
+    "title": "NBC新闻采访走红故障后的聊天机器人“AI Emma”"
+  },
+  "news:id:0cf7d75c08": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5591aa339381bf78da8af2947aad9a6658192b0d6ccf48336f053040cb5232f8",
+    "summary": "SpaceX交易可能回报特斯拉股东，需要关注什么",
+    "title": "SpaceX交易可能回报特斯拉股东，需要关注什么"
+  },
+  "news:id:0d3f36e028": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9561f5e25b154f773a05308771949863fd0894c04b74b30e73dd68ef9fed55be",
+    "summary": "加州：2027年起，厌倦聊天机器人的客户可要求人工客服",
+    "title": "加州：2027年起，厌倦聊天机器人的客户可要求人工客服"
+  },
+  "news:id:0db95290f1": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c8a3a9bfc380aa74d44042362083116963819ab8e9036477f78b71b586c4f096",
+    "summary": "AI担忧持续，英伟达股价暴跌，美国股市下滑",
+    "title": "AI担忧持续，英伟达股价暴跌，美国股市下滑"
   },
   "news:id:0f6ec5de0d": {
     "engine": "zh-v1",
@@ -360,40 +418,61 @@
     "summary": "利奥·赖克说Z世代没有真正的问题（这很搞笑）",
     "title": "利奥·赖克说Z世代没有真正的问题（这很搞笑）"
   },
-  "news:id:136ec6a8d0": {
+  "news:id:13c0ef7b91": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e2b53439c8b0b0cc49c27d8e4cebf53cfbe5396161ab5c340da2528cc07f8196",
-    "summary": "英伟达CEO因出轨丑闻遭两党嘲讽与谴责",
-    "title": "英伟达CEO因出轨丑闻遭两党嘲讽与谴责"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7e3b388323373d5d4e5eea19a16a37ebf3b166b2514855f63bbca95017ab138e",
+    "summary": "OpenAI的矩阵乘法论文解决了计算机科学中一个更难的问题",
+    "title": "OpenAI的矩阵乘法论文解决了计算机科学中一个更难的问题"
   },
-  "news:id:164cccd261": {
+  "news:id:13f87fdb0e": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "b3abc4a7d505df8f7aa3dd0717bb65655424e1883fa934116ec4f1e9c8066cc6",
-    "summary": "特斯拉为Cybercab改造服务中心，现有客户可能受影响",
-    "title": "特斯拉为Cybercab改造服务中心，现有客户可能受影响"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "04831426c80a28014d5fc484449e067f1060bdee594398c6283d66ccbda1ccdd",
+    "summary": "OpenAI告诉员工必须“迎接”上市公司的压力",
+    "title": "OpenAI告诉员工必须“迎接”上市公司的压力"
   },
-  "news:id:16fbff5f47": {
+  "news:id:140a3a015f": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e4086b9aec21e0e40118c1e4215064a11f3e23a1c4d9840d3e3d9e4238e5728a",
-    "summary": "WebGPU：在浏览器的GPU上运行Futhark",
-    "title": "WebGPU：在浏览器的GPU上运行Futhark"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2138dbf311d19e70436838e3882f6b2b0a7b6587ce9f1af4ff05f9faaa468f73",
+    "summary": "马斯克的USAID灾难不知怎么成了一位著名喜剧演员的麻烦",
+    "title": "马斯克的USAID灾难不知怎么成了一位著名喜剧演员的麻烦"
   },
-  "news:id:1a80a96f58": {
+  "news:id:178379239d": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "841c544af07a633777159aeca578b7ddac6a22008d92437ef184ea708d5fea7d",
-    "summary": "英伟达间谍丑闻如何揭示我们时代的AI军备竞赛",
-    "title": "英伟达间谍丑闻如何揭示我们时代的AI军备竞赛"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4c10dc1ea81d3190623b04cb91028a38d454aa3efb05912749cd2cffed34d677",
+    "summary": "中国一交通隧道起火，造成22人死亡",
+    "title": "中国一交通隧道起火，造成22人死亡"
   },
-  "news:id:1b2d47f319": {
+  "news:id:191ca3cddf": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "b9142d1f202f3a2b972aa9059e9d496c05dfcd8b3c373f4fa8d28088548aab33",
-    "summary": "末日生存储备成为主流",
-    "title": "末日生存储备成为主流"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "fa40903b35ec079b19a22bdbd74afd5470b8f0c14bdc006aca485a03d11e6ee5",
+    "summary": "特斯拉2026.44.2.1推送：服务菜单重新设计，SI计算机更名",
+    "title": "特斯拉2026.44.2.1推送：服务菜单重新设计，SI计算机更名"
+  },
+  "news:id:19dda4b0ff": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "adb42c84c6a70f05b01c5875aeab1ca44ffb96905fec9c05efbb656779322a13",
+    "summary": "OpenAI年化收入据报道徘徊在500亿美元左右",
+    "title": "OpenAI年化收入据报道徘徊在500亿美元左右"
+  },
+  "news:id:1af7af0c36": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "932a3a7689a0c31dd9d6453939efcc03a18732b043156098c5dbf91f4b161269",
+    "summary": "台积电第五座亚利桑那芯片厂动工",
+    "title": "台积电第五座亚利桑那芯片厂动工"
+  },
+  "news:id:1d16fca795": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2f405fda89244ec488aec1a35d049d2e15c86be2ffea1c30e8f9a7802f9e901a",
+    "summary": "武装分子袭击巴基斯坦大型矿业项目并劫持人质，当局称",
+    "title": "武装分子袭击巴基斯坦大型矿业项目并劫持人质，当局称"
   },
   "news:id:1df555252f": {
     "engine": "zh-v1",
@@ -401,6 +480,20 @@
     "src_hash": "d481fd863d3144c4b1f6e9e8aab80df8481b9f8e13ad12b28aaf6424c7b0d0ce",
     "summary": "银行巨头称亿万富翁人数创历史新高",
     "title": "银行巨头称亿万富翁人数创历史新高"
+  },
+  "news:id:1ef442d41c": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "76ed43de460ba12019abe329302e48ee663f6660d32b1dc6e6b10c809ed78157",
+    "summary": "夏威夷大学马诺阿分校研究者用AI将液滴表面张力测量加快100倍",
+    "title": "夏威夷大学马诺阿分校研究者用AI将液滴表面张力测量加快100倍"
+  },
+  "news:id:1f8700ab80": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "023e13afa60427a46b01e3695c738682fdd5d19aa9900340b1b6873a62024897",
+    "summary": "SpaceX从卡纳维拉尔角发射加拿大雷达成像卫星",
+    "title": "SpaceX从卡纳维拉尔角发射加拿大雷达成像卫星"
   },
   "news:id:1fdef46fd5": {
     "engine": "zh-v1",
@@ -418,10 +511,10 @@
   },
   "news:id:209ca8cc88": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-05T09:20:52+09:00",
-    "src_hash": "2b3e3ec36408da94734065892b122f562d9c5173aa5c20301b1eecdc87a2bcba",
-    "summary": "BBC负责人警告英国媒体面临“真正的危险”，BBC经费之争持续",
-    "title": "BBC负责人警告英国媒体面临“真正的危险”，BBC经费之争持续"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5a451ba573b00bcd6b1161ef79b57871ed8bfb0461c701922fe683ee6ae0bd90",
+    "summary": "BBC负责人警告，执照费决定临近，英国媒体面临“真正风险”",
+    "title": "BBC负责人警告，执照费决定临近，英国媒体面临“真正风险”"
   },
   "news:id:222f15142f": {
     "engine": "zh-v1",
@@ -437,19 +530,26 @@
     "summary": "国会在多年对特朗普顺从后开始监督英伟达",
     "title": "国会在多年对特朗普顺从后开始监督英伟达"
   },
-  "news:id:28486c92cb": {
+  "news:id:28bd52b8ed": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "87d5b3db88c11e7d677cbb55d097c52c4778da0b46e332d8449d66e0c2404964",
-    "summary": "黄仁勋解释英伟达2025年6月为何封禁Megaspeed",
-    "title": "黄仁勋解释英伟达2025年6月为何封禁Megaspeed"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "22df6150102da8bb063e8c40c9a7324e52183ccdc62052b1d0746d4714d403f9",
+    "summary": "宾夕法尼亚法院推翻电动车直销例外中仅限特斯拉的限制",
+    "title": "宾夕法尼亚法院推翻电动车直销例外中仅限特斯拉的限制"
   },
-  "news:id:29c6e2644e": {
+  "news:id:292c36c3c4": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "710990830edc4891c9de0e96c28c590acdc40769e2a0e503251425b4c0137ba9",
-    "summary": "复职的英伟达CEO黄仁勋就间谍丑闻公开作证",
-    "title": "复职的英伟达CEO黄仁勋就间谍丑闻公开作证"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b787d8caa148205bccb86201d18647a6a63b675613125f4fe173a4dd688d419f",
+    "summary": "我的OpenAI Dot在我没要求的情况下有了发现",
+    "title": "我的OpenAI Dot在我没要求的情况下有了发现"
+  },
+  "news:id:298c728d67": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9c7e5e339fa356d82826783174e3e135db239bb6478b81b8b33028cb5c8382ec",
+    "summary": "量子股大涨的一周撞上OpenAI传闻，对比特币仍是利空",
+    "title": "量子股大涨的一周撞上OpenAI传闻，对比特币仍是利空"
   },
   "news:id:2b97c4db2a": {
     "engine": "zh-v1",
@@ -458,6 +558,20 @@
     "summary": "泰勒·斯威夫特获得前排座位，观看达科塔·约翰逊与MGK的酋长队约会之夜",
     "title": "泰勒·斯威夫特获得前排座位，观看达科塔·约翰逊与MGK的酋长队约会之夜"
   },
+  "news:id:2d7b915056": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "380542ec0a91c51d164177ad80f3e08046a1ceb904b4f6acbd0d2bb49295262e",
+    "summary": "德州一人在移民执法争议中被ICE官员开枪击中",
+    "title": "德州一人在移民执法争议中被ICE官员开枪击中"
+  },
+  "news:id:2e37e67271": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c28e216d1f9725ebe26dae8d1cbe910d9f7334115b6552aba0cafde261431247",
+    "summary": "地铁袭击中头部重伤的男子已死亡",
+    "title": "地铁袭击中头部重伤的男子已死亡"
+  },
   "news:id:2f15aa58e0": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -465,19 +579,26 @@
     "summary": "美国国安局为后量子密码做准备的六个步骤",
     "title": "美国国安局为后量子密码做准备的六个步骤"
   },
-  "news:id:349a757374": {
+  "news:id:308c75d03b": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "8e60d2bc8d7517ca9945199381ed0018eb74d71dd39402d04aa635c4fbd2430f",
-    "summary": "卡尼放弃2030年气候目标，其重大项目法案推进",
-    "title": "卡尼放弃2030年气候目标，其重大项目法案推进"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "66005e5b8d92a5ac0dbe82dd89fc8c6c7036da73f53bf48f91bb015eea62e1dc",
+    "summary": "医生与AI镜子：算法时代的权威",
+    "title": "医生与AI镜子：算法时代的权威"
   },
-  "news:id:34afd9b1af": {
+  "news:id:328248df75": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "33540fa6951e9836c22a3e7c2d75a7381cd06daee494994e8843ae769d4a9c22",
-    "summary": "知情人称拉特尼克及副手阻碍英伟达芯片走私调查：“案件死在商务部”",
-    "title": "知情人称拉特尼克及副手阻碍英伟达芯片走私调查：“案件死在商务部”"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5c4a2da419e05bf331d7e702acf87db9968366940b51827622c0937c5b987679",
+    "summary": "《纽约时报》：与中国有关的黑客利用AI入侵美国机构",
+    "title": "《纽约时报》：与中国有关的黑客利用AI入侵美国机构"
+  },
+  "news:id:34d2ec2648": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d69b1f83c0b96b9bc1cb51a1a5a0b4705f7752a528e2e7d291550c996d496cbf",
+    "summary": "我写给国会的关于AI的公开信｜比尔·盖茨",
+    "title": "我写给国会的关于AI的公开信｜比尔·盖茨"
   },
   "news:id:3577840cef": {
     "engine": "zh-v1",
@@ -514,6 +635,20 @@
     "summary": "AI忧虑让这个“维多利亚式”市场今年比美国股市更有优势",
     "title": "AI忧虑让这个“维多利亚式”市场今年比美国股市更有优势"
   },
+  "news:id:390c97380e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "32883fc34e53b4a6e09c4835190f980c8231bd213cfe3f4ab807ab65c13815de",
+    "summary": "犹他对德州理工直播：2026年Big 12冠军赛",
+    "title": "犹他对德州理工直播：2026年Big 12冠军赛"
+  },
+  "news:id:3b53fc184d": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "395444c0e7e7690bebc2addac09b1ff67a03e972332c182089cd43becfb86b27",
+    "summary": "特斯拉年会证明它需要SpaceX来救助",
+    "title": "特斯拉年会证明它需要SpaceX来救助"
+  },
   "news:id:3c6389e367": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -528,12 +663,40 @@
     "summary": "周四橄榄球之夜：酋长队17比10压制公羊队",
     "title": "周四橄榄球之夜：酋长队17比10压制公羊队"
   },
+  "news:id:3df77e2d2e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9ea057463f89c2b9c4791404536e21ce63d8aa90a826d52ecf92ad2357b0d8ee",
+    "summary": "按烂番茄评分排名的迈克尔·凯恩电影",
+    "title": "按烂番茄评分排名的迈克尔·凯恩电影"
+  },
+  "news:id:3e8db1f76f": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "08b29439eccece6bd3c267adc8c58e71e688ae9f4251f0229eb783477751a043",
+    "summary": "英国和法国称俄罗斯关于伯纳姆-马克龙通话的说法“新低”",
+    "title": "英国和法国称俄罗斯关于伯纳姆-马克龙通话的说法“新低”"
+  },
+  "news:id:3f6465cb61": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5d7be2afb0e076d5f80fe73ad39b4effa4023fe0407e295980b522865dcdd1ee",
+    "summary": "Yo回归，让人想起互联网曾经很有趣的时代",
+    "title": "Yo回归，让人想起互联网曾经很有趣的时代"
+  },
   "news:id:4151399648": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "f052777d2d60546abaa7c1eb4bd67ecbdaf49b0bb8225d1001c23e4a51f214da",
     "summary": "AI智能体能帮你省钱，但你得付出这些代价",
     "title": "AI智能体能帮你省钱，但你得付出这些代价"
+  },
+  "news:id:41f9122274": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2866c195179f680d9856b9fad02ee07acdd34f9031dbe55df894dbfdbd27810b",
+    "summary": "SpaceX请求科奇斯县再为数据中心项目重新划定600英亩土地",
+    "title": "SpaceX请求科奇斯县再为数据中心项目重新划定600英亩土地"
   },
   "news:id:44068aac86": {
     "engine": "zh-v1",
@@ -542,12 +705,33 @@
     "summary": "加拿大主播在暴风雨中“洛杉矶河小骑行”几天后被ICE拘留",
     "title": "加拿大主播在暴风雨中“洛杉矶河小骑行”几天后被ICE拘留"
   },
+  "news:id:453a7a0c94": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "24a47f3002f8e2694a91b10b177db4a67f0c0ccccc72b6e2c13a36deb9289dae",
+    "summary": "Ars直播：如何确保AI造福社会",
+    "title": "Ars直播：如何确保AI造福社会"
+  },
   "news:id:457f34771c": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "9a017de109bdbe888c9ead2a1a708771eee2665b3f25d0b0a3153c665a3f9e48",
     "summary": "如何评估12月8日前SpaceX的禁售期到期",
     "title": "如何评估12月8日前SpaceX的禁售期到期"
+  },
+  "news:id:467bfc63f8": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9f882a529fecd6b430a622cb2ee7464d2cca83a5bca70b5ba16c50fad25b20bc",
+    "summary": "特斯拉Robotaxi扩张对一名盲人少年产生积极影响",
+    "title": "特斯拉Robotaxi扩张对一名盲人少年产生积极影响"
+  },
+  "news:id:472a82b16b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9c22899972f4ee4fb8753b7a9f543733be65c6582678534aea4395e7d80bb869",
+    "summary": "议员公布黄仁勋众议院证词，英伟达股价继续下跌",
+    "title": "议员公布黄仁勋众议院证词，英伟达股价继续下跌"
   },
   "news:id:481f60a6e6": {
     "engine": "zh-v1",
@@ -563,12 +747,33 @@
     "summary": "AI公司又干了什么？测验里有答案",
     "title": "AI公司又干了什么？测验里有答案"
   },
+  "news:id:490e135281": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "a7640e0d035eaf541236e85a022a9494cbf3c395afe4b0c3a51afcd174d839eb",
+    "summary": "YouTube将在全平台取消AI生成音乐的收益，并推出声音深度伪造检测工具",
+    "title": "YouTube将在全平台取消AI生成音乐的收益，并推出声音深度伪造检测工具"
+  },
   "news:id:4a4cbf21b8": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "ce02373ec14214b68ab606574a2892be58528559b7f2a248b0912be8588ccf3d",
     "summary": "法院裁定澳大利亚连锁巨头Woolworths以虚假折扣误导顾客",
     "title": "法院裁定澳大利亚连锁巨头Woolworths以虚假折扣误导顾客"
+  },
+  "news:id:4a72bff9f0": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9e1580bf576e1be31138acb4a689c4b4aea553e5afe7a76fef8206de954ca976",
+    "summary": "分析：特朗普全力支持英伟达老板带来明显政治风险",
+    "title": "分析：特朗普全力支持英伟达老板带来明显政治风险"
+  },
+  "news:id:4c240dd107": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "61deac5acc0123d980666e684dd1079efd3992520b0c96a6c0050c587a74d255",
+    "summary": "特斯拉Model Y L首发版涨价2000美元至63990美元",
+    "title": "特斯拉Model Y L首发版涨价2000美元至63990美元"
   },
   "news:id:4c978d1db7": {
     "engine": "zh-v1",
@@ -577,12 +782,26 @@
     "summary": "DoorDash称客户数据在AI辅助的入侵中泄露",
     "title": "DoorDash称客户数据在AI辅助的入侵中泄露"
   },
-  "news:id:55a345b932": {
+  "news:id:4f519c4eb5": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "01e5a7433862d39cd2fecc0df7a3a135c339d421ff9cca8ca438fd308f22be9f",
-    "summary": "马斯克向特斯拉HW3车主承诺折扣，而非他们付费买的自动驾驶",
-    "title": "马斯克向特斯拉HW3车主承诺折扣，而非他们付费买的自动驾驶"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c6c1f9d66e913886b47629a720fe4bc50eea35ff7dd8f7cb28a47b2d801a7acd",
+    "summary": "特斯拉Cybercab本月晚些时候开始交付，但还有一件事没完成",
+    "title": "特斯拉Cybercab本月晚些时候开始交付，但还有一件事没完成"
+  },
+  "news:id:51f8750b4e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "55373ffb9f5fea59026902b002ba23b78634b83d04c895b16f3e19b129f37fa2",
+    "summary": "古巴谴责飞机散发传单是“侵犯”其领空",
+    "title": "古巴谴责飞机散发传单是“侵犯”其领空"
+  },
+  "news:id:536e92a893": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5d4a81471b4cd9083118f989838869261a9def2de8d339766c2a3b78b8e85fe2",
+    "summary": "特斯拉美国Q1销量大跌，但仍扩大了市场份额",
+    "title": "特斯拉美国Q1销量大跌，但仍扩大了市场份额"
   },
   "news:id:589f7ed570": {
     "engine": "zh-v1",
@@ -590,6 +809,20 @@
     "src_hash": "82b593bfa489e464a74ed967c93f3ba569c3c34efd67011748a5a4de03055986",
     "summary": "英伟达称黄仁勋的证词体现了对国家安全的承诺",
     "title": "英伟达称黄仁勋的证词体现了对国家安全的承诺"
+  },
+  "news:id:5a149e67a1": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "be47dd2bd8df98012d28c0104fe4a3fa1aa7b8053653d44d956cb03cffe4b163",
+    "summary": "特朗普在里根图书馆演讲中为给他带来选举麻烦的外交政策辩护",
+    "title": "特朗普在里根图书馆演讲中为给他带来选举麻烦的外交政策辩护"
+  },
+  "news:id:5a69b16b30": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d113f81084d2c6cbde7f07825955062badaa1d8f64a6bdaa8be30ecf22ce7cd1",
+    "summary": "马斯克承认数百万辆特斯拉HW3汽车搭载了有缺陷的芯片",
+    "title": "马斯克承认数百万辆特斯拉HW3汽车搭载了有缺陷的芯片"
   },
   "news:id:5bc9346d2e": {
     "engine": "zh-v1",
@@ -619,6 +852,13 @@
     "summary": "特朗普支持国会调查英伟达CEO黄仁勋",
     "title": "特朗普支持国会调查英伟达CEO黄仁勋"
   },
+  "news:id:6243251e46": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b055199b5957da9c04a4e377e07e2fd23ae28b917997039334fe66115c65b728",
+    "summary": "报道：特斯拉因内存问题放弃AI4.5芯片，转向AI5和AI6",
+    "title": "报道：特斯拉因内存问题放弃AI4.5芯片，转向AI5和AI6"
+  },
   "news:id:62bbb45684": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -628,10 +868,10 @@
   },
   "news:id:63adcdc286": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-05T09:20:52+09:00",
-    "src_hash": "e3ff74e144228524981a8229029fe3ad7b54322c581b7068c6f9731f4f4346f4",
-    "summary": "OpenAI报道重燃AI担忧，华尔街期货回落",
-    "title": "OpenAI报道重燃AI担忧，华尔街期货回落"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "831ce01139b0992f70fc2e2013cc17b9dc0b7ea952c1a0369db486a09344a3dc",
+    "summary": "英伟达引发新一轮AI担忧，华尔街大幅下跌",
+    "title": "英伟达引发新一轮AI担忧，华尔街大幅下跌"
   },
   "news:id:6410ccb4a7": {
     "engine": "zh-v1",
@@ -639,6 +879,20 @@
     "src_hash": "10c6d5347be56e525e9405b1c4dd50a659460e13a0f65da6f273c2b0958773a3",
     "summary": "印尼警方称巴布亚骚乱至少造成62人死亡",
     "title": "印尼警方称巴布亚骚乱至少造成62人死亡"
+  },
+  "news:id:6467051d74": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3f0e06d65b952f989deb5d2fb27916677daa972309f7974659990af0a558aeeb",
+    "summary": "法国、英国称俄罗斯关于讨论吞并的说法是“拙劣的虚假信息”",
+    "title": "法国、英国称俄罗斯关于讨论吞并的说法是“拙劣的虚假信息”"
+  },
+  "news:id:67d796e5a9": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bf2ec7d7c37b611b57ce45c58b59a43452298ccd811094c2e693b240fd53b1cc",
+    "summary": "特朗普将加州一处国家森林更名为约翰·韦恩森林",
+    "title": "特朗普将加州一处国家森林更名为约翰·韦恩森林"
   },
   "news:id:68a3547186": {
     "engine": "zh-v1",
@@ -654,12 +908,12 @@
     "summary": "Anthropic对比SpaceX：哪只股票会先涨100%？",
     "title": "Anthropic对比SpaceX：哪只股票会先涨100%？"
   },
-  "news:id:695267e86e": {
+  "news:id:6b12ec23ac": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e7d863cea1d1ce3ce679c4afeeb536651f0ff9db4da110930c1dca2dee32b5bc",
-    "summary": "特斯拉纵火者认罪，美国司法部公布完整细节",
-    "title": "特斯拉纵火者认罪，美国司法部公布完整细节"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "48a45e6917d5a4202c9b47949ba045954cf52cea8262f73b6b89d7ef8a433f89",
+    "summary": "据报道GPT-6.2首秀令人失望后，OpenAI收入增速停滞",
+    "title": "据报道GPT-6.2首秀令人失望后，OpenAI收入增速停滞"
   },
   "news:id:6c51983896": {
     "engine": "zh-v1",
@@ -667,6 +921,13 @@
     "src_hash": "892ca1904138b526473f8139e54aa911d211bf96657d764e5a84b0d994fa0d79",
     "summary": "艾拉妮丝·莫莉塞特如今选择没有感情的AI？",
     "title": "艾拉妮丝·莫莉塞特如今选择没有感情的AI？"
+  },
+  "news:id:6ca1a568d7": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "18dd45b64b8761dd49073e79edfd900e978ee1bbe7e7d5ed5805bdc27cf04628",
+    "summary": "Anthropic联合创始人称今年大多数Claude模型用的算力少得多",
+    "title": "Anthropic联合创始人称今年大多数Claude模型用的算力少得多"
   },
   "news:id:6d1dbede28": {
     "engine": "zh-v1",
@@ -689,12 +950,26 @@
     "summary": "软件工程师的好消息：马斯克称需要更多工程师",
     "title": "软件工程师的好消息：马斯克称需要更多工程师"
   },
+  "news:id:6fde110006": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d763f51f8cf2ecd99ca7a35583b0ec00899c4f513bbd5be0419bf665ca7e6aaa",
+    "summary": "美国第二位法官阻止特朗普建造巨型拱门的计划",
+    "title": "美国第二位法官阻止特朗普建造巨型拱门的计划"
+  },
   "news:id:712925e135": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "cdfc1143652b8f837d10fc181d5298100797712eeadd5fccf8a94ecbc6e2d480",
     "summary": "黄仁勋回归后，2027年前该买英伟达吗？",
     "title": "黄仁勋回归后，2027年前该买英伟达吗？"
+  },
+  "news:id:71608ae237": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "84b6ad7ca5f5dc4f5b39e359f77ac0d3ca14f04c455dc9668c3f0cb8b1c189dd",
+    "summary": "哪些环节值得保留人工？REDMOD之后的医疗AI",
+    "title": "哪些环节值得保留人工？REDMOD之后的医疗AI"
   },
   "news:id:7205863616": {
     "engine": "zh-v1",
@@ -709,6 +984,13 @@
     "src_hash": "b02c2c04a86484d80a9ece45264b659331a1267471ba64464626b9922a95faed",
     "summary": "Slash的前妻Perla希望他公开枪与玫瑰的账目，以确定是否少付了她钱",
     "title": "Slash的前妻Perla希望他公开枪与玫瑰的账目，以确定是否少付了她钱"
+  },
+  "news:id:73b2c93c04": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "516796dbbf05002c21f88748aea8d26cdb02d886941e32096143b912c2ce5da5",
+    "summary": "“相当愚蠢”：FEC文件显示马斯克2026年选举捐款超500 million美元",
+    "title": "“相当愚蠢”：FEC文件显示马斯克2026年选举捐款超500 million美元"
   },
   "news:id:7430da2ad5": {
     "engine": "zh-v1",
@@ -733,10 +1015,10 @@
   },
   "news:id:78a676380e": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-05T09:20:52+09:00",
-    "src_hash": "0f804e08a97c6695aea4298c4dff87d7cedac75d151832b49e8f870531261d3b",
-    "summary": "特斯拉将在中国推送辅助驾驶升级",
-    "title": "特斯拉将在中国推送辅助驾驶升级"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "11a3c34200210b6129eb25f77de63cabc8e413de3f647743d598436f26f09396",
+    "summary": "特斯拉在中国推送辅助驾驶升级，实现监管突破",
+    "title": "特斯拉在中国推送辅助驾驶升级，实现监管突破"
   },
   "news:id:7a2b1fccc9": {
     "engine": "zh-v1",
@@ -766,19 +1048,12 @@
     "summary": "OpenAI融资困难：“泡沫里的空气已经漏掉”",
     "title": "OpenAI融资困难：“泡沫里的空气已经漏掉”"
   },
-  "news:id:7e9dc9e270": {
+  "news:id:7f2d08114d": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "afaad2de156876f861979d1ca8098bdc34379a6247addaab10a8c3c0ba859254",
-    "summary": "特斯拉超级工厂附近半挂车多车相撞，2人重伤",
-    "title": "特斯拉超级工厂附近半挂车多车相撞，2人重伤"
-  },
-  "news:id:7f42bf6156": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
-    "summary": "黄仁勋在激烈的参议院听证会上称AI芯片被走私到中国",
-    "title": "黄仁勋在激烈的参议院听证会上称AI芯片被走私到中国"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "21a820c59ed944b961d549c9b8a78d72766ca386ffadd0c96f43bef3b138a60c",
+    "summary": "小型飞机在哈瓦那上空撒传单，呼吁推翻古巴政府",
+    "title": "小型飞机在哈瓦那上空撒传单，呼吁推翻古巴政府"
   },
   "news:id:8025960377": {
     "engine": "zh-v1",
@@ -794,6 +1069,20 @@
     "summary": "立陶宛一座旧纺织厂想成为欧洲最大的科技园区",
     "title": "立陶宛一座旧纺织厂想成为欧洲最大的科技园区"
   },
+  "news:id:81ba22700d": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4c5a962d94dbcc025e2af4bde47afe4edd14c863c509edcec5313c8b6fa888cd",
+    "summary": "25,000美元投资Anthropic能让你提前退休吗？",
+    "title": "25,000美元投资Anthropic能让你提前退休吗？"
+  },
+  "news:id:8309718f8b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "83a638736ad0f40ecd485783b0c6d5f2ed77b866523154c7f6fb7b5112caa041",
+    "summary": "OneWeb发射21任务",
+    "title": "OneWeb发射21任务"
+  },
   "news:id:832970e70d": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -808,12 +1097,26 @@
     "summary": "特斯拉可能让Cybertruck再多撑一段时间",
     "title": "特斯拉可能让Cybertruck再多撑一段时间"
   },
+  "news:id:8756541bc3": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9d050b699eb0b096be81e43a0ba49eaf680da6e401ccc02c811f2c09be2f63f4",
+    "summary": "特斯拉辅助驾驶在中国获部分批准，但仍需手握方向盘",
+    "title": "特斯拉辅助驾驶在中国获部分批准，但仍需手握方向盘"
+  },
   "news:id:8786c9e377": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "8f95c3f3309a3f1c2661a172a217846bd6e14bf857930f9fa91da0479104b08a",
     "summary": "流亡的反对派领袖埃德蒙多·冈萨雷斯返回委内瑞拉",
     "title": "流亡的反对派领袖埃德蒙多·冈萨雷斯返回委内瑞拉"
+  },
+  "news:id:87c310a14c": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c27970abf81849759649db2a3f853b9c7017ff3de9f39f745fa55a87c2caec02",
+    "summary": "空军飞行员在F-16坠入霍尔木兹海峡后获救",
+    "title": "空军飞行员在F-16坠入霍尔木兹海峡后获救"
   },
   "news:id:899d0386a8": {
     "engine": "zh-v1",
@@ -822,12 +1125,33 @@
     "summary": "我们需要一再向马斯克提出的问题",
     "title": "我们需要一再向马斯克提出的问题"
   },
+  "news:id:8b69c94cb5": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8664ba95d78b5b5bf67ac7ec7d3eaeb64b55ed297ad61aed3801183502155df3",
+    "summary": "为加州公务员扩大AI使用渠道",
+    "title": "为加州公务员扩大AI使用渠道"
+  },
+  "news:id:8bb4396b9b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d713d3143cc8ba80c3554b812aacf3d202ed8200b3cd5a138c1dca9222d38da8",
+    "summary": "直击：特朗普在亚利桑那芯片工厂奠基仪式上讲话，英伟达正受审视",
+    "title": "直击：特朗普在亚利桑那芯片工厂奠基仪式上讲话，英伟达正受审视"
+  },
   "news:id:8bc89fe03e": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "375bf76ef853345c6002a0654be7dcd91b2e2662bdd95f01b811a83761e0d203",
     "summary": "受OpenAI报道影响，科技股期货下跌",
     "title": "受OpenAI报道影响，科技股期货下跌"
+  },
+  "news:id:8c19e9a226": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "97e9d0b2328bbba7c74786acc465dba0613f994c1a10f311bf642d3bb71c7d28",
+    "summary": "Google Health 5.14更新推送，新增搜索功能和“今日”更新",
+    "title": "Google Health 5.14更新推送，新增搜索功能和“今日”更新"
   },
   "news:id:8d598e64bd": {
     "engine": "zh-v1",
@@ -843,12 +1167,33 @@
     "summary": "谷歌在十二月大更新中给Googlebook系统带来急需的关注",
     "title": "谷歌在十二月大更新中给Googlebook系统带来急需的关注"
   },
+  "news:id:8f4a8d12dd": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8a0078052c53c8099312fd794e0d9c13903f9aa903f6f08a2a95efd2e96ea921",
+    "summary": "Apollo Research高管称OpenAI正在限制其独立评估人员",
+    "title": "Apollo Research高管称OpenAI正在限制其独立评估人员"
+  },
+  "news:id:8ffed1b9f3": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9732edae63c7d1964ecc0b7b677f1516ab5e70e06afa7daa69bb4710e725bcdb",
+    "summary": "亚利桑那居民反对马斯克的SpaceX项目",
+    "title": "亚利桑那居民反对马斯克的SpaceX项目"
+  },
   "news:id:9015a71a7e": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "d5579b899237a25c28781bde8419ea979753bbdd7b15710e3e8f19afac7a1b02",
     "summary": "ARTEX是什么？为何这款AI黑客工具构成如此大的威胁？- ABC新闻",
     "title": "ARTEX是什么？为何这款AI黑客工具构成如此大的威胁？- ABC新闻"
+  },
+  "news:id:91e15663c2": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8b7fdc470b26e2bb54e32cee23894a86f951440b44b012c65b241719f116877f",
+    "summary": "特朗普参观凤凰城台积电芯片工厂",
+    "title": "特朗普参观凤凰城台积电芯片工厂"
   },
   "news:id:921dda4e79": {
     "engine": "zh-v1",
@@ -857,12 +1202,12 @@
     "summary": "尽管有英伟达兜底，31亿美元AI芯片贷款仍陷停滞",
     "title": "尽管有英伟达兜底，31亿美元AI芯片贷款仍陷停滞"
   },
-  "news:id:95239a30c0": {
+  "news:id:93f679a7f1": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "782f81e09e19b3bc8a6be0e24c39e962e409a3a577aa683a4bf8ab8edb270284",
-    "summary": "法官初步认定特斯拉歧视黑人员工，可能赔偿数百万美元",
-    "title": "法官初步认定特斯拉歧视黑人员工，可能赔偿数百万美元"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8b29b0e8c6ae47db038c6ab4d245c5727bd4af01837bdde97bdfcae1e451ffa5",
+    "summary": "阿曼达·塞弗里德听说自己干裂的嘴唇“略显标志性”",
+    "title": "阿曼达·塞弗里德听说自己干裂的嘴唇“略显标志性”"
   },
   "news:id:95c799561d": {
     "engine": "zh-v1",
@@ -871,6 +1216,13 @@
     "summary": "英伟达争议使美中关系复杂化",
     "title": "英伟达争议使美中关系复杂化"
   },
+  "news:id:96739fd96b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "794ec1981a3fd47c111851d5315e5e294e5aa7b1ebeff2dbf099729adabce512",
+    "summary": "FCC批准SpaceX向轨道发射100万颗数据中心卫星",
+    "title": "FCC批准SpaceX向轨道发射100万颗数据中心卫星"
+  },
   "news:id:985d2f8282": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -878,12 +1230,12 @@
     "summary": "马斯克的DOGE让能源部花235百万美元付钱让员工在家待命",
     "title": "马斯克的DOGE让能源部花235百万美元付钱让员工在家待命"
   },
-  "news:id:98b3841cf2": {
+  "news:id:9886bd520c": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "3c4d00f6a6df02e738c12f6deb60e221e5811de59371b5a0a8b7ddff17c6b77f",
-    "summary": "特朗普暗示对黄仁勋的支持有限度",
-    "title": "特朗普暗示对黄仁勋的支持有限度"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "07e766bbd32d82e8b2d9fee736c3dacb4571dcdf5f5a575310ee4748268f1a0e",
+    "summary": "痴迷《嗜血法医》的法医学学生因谋杀被判25年",
+    "title": "痴迷《嗜血法医》的法医学学生因谋杀被判25年"
   },
   "news:id:98bd212cc7": {
     "engine": "zh-v1",
@@ -892,12 +1244,12 @@
     "summary": "NROL-132任务",
     "title": "NROL-132任务"
   },
-  "news:id:99e0cd5f60": {
+  "news:id:9999c6dfbf": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "152fae4e486892543322e0229d18af98c5c64e3a1482e7139dbf4641623e4dc2",
-    "summary": "俄罗斯袭击购物中心，致基辅陷入混乱的致命袭击潮",
-    "title": "俄罗斯袭击购物中心，致基辅陷入混乱的致命袭击潮"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "84930f4e9b71f91890e3ecb113d31361c8c70d5e77d0d8e22d8b5c6fc667c323",
+    "summary": "英伟达推迟提交10-Q，承认管理层失职，黄仁勋调查压力加大",
+    "title": "英伟达推迟提交10-Q，承认管理层失职，黄仁勋调查压力加大"
   },
   "news:id:9bd25ff986": {
     "engine": "zh-v1",
@@ -920,12 +1272,40 @@
     "summary": "马斯克称黄仁勋参议院听证会是“假的”，少数科技人物为英伟达CEO辩护",
     "title": "马斯克称黄仁勋参议院听证会是“假的”，少数科技人物为英伟达CEO辩护"
   },
+  "news:id:9e6c5b7667": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c510f6b2b29d62b5a6b18e3f0f3437d0e08b70c93f33616ee69d1d8748415d99",
+    "summary": "预测：5年后市值将超过Anthropic的2只股票",
+    "title": "预测：5年后市值将超过Anthropic的2只股票"
+  },
   "news:id:9e7eded4a9": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "d221a85e7a6c2522311dd78256b32d58cfce6fb7a0b77be682cad16453f16069",
     "summary": "伊利诺伊州参众两院通过芝加哥熊队球场管理局法案，将送交州长普利兹克",
     "title": "伊利诺伊州参众两院通过芝加哥熊队球场管理局法案，将送交州长普利兹克"
+  },
+  "news:id:9ef36017fe": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5e9557b7dba1c186c5f986447c8d732ecc22ddb8c0e8fbcfdee0712b9064c1f3",
+    "summary": "特斯拉扩大奥斯汀Robotaxi地理围栏，纳入主要郊区",
+    "title": "特斯拉扩大奥斯汀Robotaxi地理围栏，纳入主要郊区"
+  },
+  "news:id:9efa2a6501": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "91fabc3cc80a492aa6daa3f567bf6dfa0639f7006134f0dfe7353cc2ca2a1436",
+    "summary": "研究人员称，被列入黑名单的中国AI公司通过依赖英伟达芯片的公司训练模型",
+    "title": "研究人员称，被列入黑名单的中国AI公司通过依赖英伟达芯片的公司训练模型"
+  },
+  "news:id:9f79388087": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e31c444cad6c2a8f959010f6731249b83480562d1f06660a34b7f1df9e18a188",
+    "summary": "随笔｜文学界对AI视而不见",
+    "title": "随笔｜文学界对AI视而不见"
   },
   "news:id:9f9a3c8ca2": {
     "engine": "zh-v1",
@@ -934,12 +1314,68 @@
     "summary": "生成式AI之后的“知识债务”",
     "title": "生成式AI之后的“知识债务”"
   },
+  "news:id:a122665e94": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "32fa3434e77139950249cc11bad1fcca3af45f918b3544719055402db45847d0",
+    "summary": "CalPERS、CalSTRS和纽约基金投反对票，特斯拉股东仍再次支持马斯克薪酬",
+    "title": "CalPERS、CalSTRS和纽约基金投反对票，特斯拉股东仍再次支持马斯克薪酬"
+  },
+  "news:id:a15f0714c3": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ce2b465019c4bab0f1b68764260752e71cc6e72b0e643285410418a980730edf",
+    "summary": "加州法官可能在种族歧视案中判特斯拉败诉",
+    "title": "加州法官可能在种族歧视案中判特斯拉败诉"
+  },
+  "news:id:a21f93cad5": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "da5012e4b0c32c3ed064d09e4846a690855b57051df1fc31b4835254edb61386",
+    "summary": "英伟达称“高级管理层未能”报告关系，内部调查仍在进行",
+    "title": "英伟达称“高级管理层未能”报告关系，内部调查仍在进行"
+  },
+  "news:id:a25d841426": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "36252984f95629113133ae91ba1a14bc48825b3cc703a29edb0e361cf67bd788",
+    "summary": "AI是否重新发现了NSA自2015年就知道的密码攻击？",
+    "title": "AI是否重新发现了NSA自2015年就知道的密码攻击？"
+  },
+  "news:id:a54b486042": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e928faa51a44acac6d819a5bc4f91521ac07c37a9115586f4a2d5e811832266a",
+    "summary": "英伟达因内部控制存在重大缺陷推迟季度报告",
+    "title": "英伟达因内部控制存在重大缺陷推迟季度报告"
+  },
+  "news:id:a7d4494ae9": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bf9403bfe80a074b4c34403555a0872093ca1a53683587a43c8f464675d9b149",
+    "summary": "黄仁勋证词记录显示他不了解公司关键细节，不清楚Megaspeed为何被列入黑名单",
+    "title": "黄仁勋证词记录显示他不了解公司关键细节，不清楚Megaspeed为何被列入黑名单"
+  },
+  "news:id:a82de165b6": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0298dc04abd73f09ba673d71a157343722e221bda88cc4eca626f53a42aed76c",
+    "summary": "克里姆林宫称俄罗斯一大型核设施5人死亡后一切“在掌控中”",
+    "title": "克里姆林宫称俄罗斯一大型核设施5人死亡后一切“在掌控中”"
+  },
   "news:id:a843fe070a": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "59a01695abf07ad0ea010d2f837eaf98677be5410224e76f88ebf5f986ca1f94",
     "summary": "黑海航运遇袭威胁全球粮食供应",
     "title": "黑海航运遇袭威胁全球粮食供应"
+  },
+  "news:id:a8e1882886": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "dac928d4b3a4677facfdc61cf8a4d0ad88da24162ac4444c0fc9710470c2264b",
+    "summary": "黄仁勋的证词让英伟达的麻烦更大了",
+    "title": "黄仁勋的证词让英伟达的麻烦更大了"
   },
   "news:id:a93540a1c0": {
     "engine": "zh-v1",
@@ -969,12 +1405,26 @@
     "summary": "法官命令ICE释放有待审理庇护申请的普林斯顿博士生",
     "title": "法官命令ICE释放有待审理庇护申请的普林斯顿博士生"
   },
-  "news:id:abb795f50b": {
+  "news:id:adae02ab33": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "68a7a0e375074e64e074a4543ae9ccd43814a144827161c9cc5461837ee0d6a0",
-    "summary": "女性与科技界领袖称，黄仁勋重返英伟达传递出令人不安的信号",
-    "title": "女性与科技界领袖称，黄仁勋重返英伟达传递出令人不安的信号"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c5e56d89e6349853cccfe722d6bbcee4768e07862a44a5b221c118945135d222",
+    "summary": "明尼阿波利斯一名警察局长追查“窥探者”时遇害，2人被捕",
+    "title": "明尼阿波利斯一名警察局长追查“窥探者”时遇害，2人被捕"
+  },
+  "news:id:ae54674deb": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9da0bfe49b57e032eee1ad6739c8e0ccc0285f182a732c1ecbf42abb0014bd55",
+    "summary": "美国就英伟达与中国芯片举行听证前，卢特尼克压力加大",
+    "title": "美国就英伟达与中国芯片举行听证前，卢特尼克压力加大"
+  },
+  "news:id:af5f2690dd": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3958b0ecfa16f080dd4a6617b130a91812be43ac58c8284a7b786abc26425b30",
+    "summary": "据称在AI协助下，中国入侵了多个美国机构",
+    "title": "据称在AI协助下，中国入侵了多个美国机构"
   },
   "news:id:b0a3984193": {
     "engine": "zh-v1",
@@ -983,12 +1433,19 @@
     "summary": "英伟达的未来将面临持续不断的审视",
     "title": "英伟达的未来将面临持续不断的审视"
   },
-  "news:id:b28d9f1160": {
+  "news:id:b0e2a86bbb": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "d51e07c5032dcbad93328e09149cd77dfb8c6dbaf46e1eb20e356805d1dc2555",
-    "summary": "报道称特斯拉与SpaceX或在圣诞前合并",
-    "title": "报道称特斯拉与SpaceX或在圣诞前合并"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b11ca16877e5161409a3542d341db0594c4aa33be92deff00ff3964e2934fcf7",
+    "summary": "OpenAI：光滑四维庞加莱猜想被证否[pdf]",
+    "title": "OpenAI：光滑四维庞加莱猜想被证否[pdf]"
+  },
+  "news:id:b6663d0604": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1e679371c30848f3c48dd3144acedbf4ee128317e940acdccbffe74b3fd6cd58",
+    "summary": "飞机在哈瓦那上空投下土豆泥和“独立”传单",
+    "title": "飞机在哈瓦那上空投下土豆泥和“独立”传单"
   },
   "news:id:b66652e39a": {
     "engine": "zh-v1",
@@ -997,6 +1454,13 @@
     "summary": "俄罗斯就所谓伯纳姆与马克龙通话传闻召见英法大使",
     "title": "俄罗斯就所谓伯纳姆与马克龙通话传闻召见英法大使"
   },
+  "news:id:b671de48b8": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ed03604719bc1aa1cf2cc709b0dae7d2326e29336b7c87401e73788d17028634",
+    "summary": "FBI就机构网站新发布的文件询问前USAID官员",
+    "title": "FBI就机构网站新发布的文件询问前USAID官员"
+  },
   "news:id:b784cbd87a": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1004,12 +1468,12 @@
     "summary": "OpenAI的非营利机构以1670亿美元成为美国最大慈善机构",
     "title": "OpenAI的非营利机构以1670亿美元成为美国最大慈善机构"
   },
-  "news:id:b8163f05b6": {
+  "news:id:b849bed700": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "7054f21f202ad5aa3c07b886f1fd7b811bb2b013af9d97e00f928ed8a359477d",
-    "summary": "AMD让Ryzen 8000系列再战一轮，新增7款型号",
-    "title": "AMD让Ryzen 8000系列再战一轮，新增7款型号"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "98162c1b8bdcf757a3de856e3ae564db0afe4d9e87200889f21ecb19a0bc2f78",
+    "summary": "什么是SpaceX的Starmind？马斯克把数据中心送上太空的计划",
+    "title": "什么是SpaceX的Starmind？马斯克把数据中心送上太空的计划"
   },
   "news:id:b8c064dc28": {
     "engine": "zh-v1",
@@ -1018,12 +1482,26 @@
     "summary": "加州总检察长称将不再为死刑辩护",
     "title": "加州总检察长称将不再为死刑辩护"
   },
+  "news:id:b9b4ac3ccb": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "364c9eb3ff5fa9e777eda217090f0741803804ae99603c270d75b06618278d56",
+    "summary": "艾森科特希望下周组成以色列新政府",
+    "title": "艾森科特希望下周组成以色列新政府"
+  },
   "news:id:bb700e2bfd": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "65f0cad1acf53d5b136a41e949acda2e51d6ede3de40902e0c1ea653fecc92ab",
     "summary": "马斯克刚刚预言货币的终结，你可能有10年时间做准备",
     "title": "马斯克刚刚预言货币的终结，你可能有10年时间做准备"
+  },
+  "news:id:bd7d699a30": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b9e4a015423b9cf1c6496de521263f684c431d9ce18496a941ae3992e1d5338d",
+    "summary": "SpaceX猎鹰9号火箭从佛罗里达太空海岸发射",
+    "title": "SpaceX猎鹰9号火箭从佛罗里达太空海岸发射"
   },
   "news:id:bfe387808c": {
     "engine": "zh-v1",
@@ -1046,12 +1524,33 @@
     "summary": "我离开大科技公司，用AI来创造",
     "title": "我离开大科技公司，用AI来创造"
   },
-  "news:id:c0d6ea737e": {
+  "news:id:c12ee4aac2": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "79807f69d7810e6d7bd53a99520b277297160efe5b4fcffe991f40ba90a8a517",
-    "summary": "叙利亚军官在沙特阿拉伯的事件中身亡",
-    "title": "叙利亚军官在沙特阿拉伯的事件中身亡"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "98ef6a7d8e5d93d3d79daeabaf0ad0a10e1acc798a13a1427270bf30787847fb",
+    "summary": "特朗普前国家安全顾问博尔顿在机密文件案中被判刑",
+    "title": "特朗普前国家安全顾问博尔顿在机密文件案中被判刑"
+  },
+  "news:id:c1babb4fa3": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "19084d42b4d1e00ce428a17e72407d757117889093bab6ed3cba940607679287",
+    "summary": "特斯拉Optimus V3机器人晚了8个月，马斯克仍不说何时亮相",
+    "title": "特斯拉Optimus V3机器人晚了8个月，马斯克仍不说何时亮相"
+  },
+  "news:id:c1e47f9a6d": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1190d35d91a6da3ee3abbf6fb0167c0e54fdac8111c590eebf000f69ca9e6318",
+    "summary": "英伟达受审视之际，特朗普称赞卢特尼克",
+    "title": "英伟达受审视之际，特朗普称赞卢特尼克"
+  },
+  "news:id:c257cd801e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "cf38d0d110bfd74160753d6c5dfe1281e839bf311229fe7bc39b84c736cb2822",
+    "summary": "商界领袖警告AI热潮可能让美国黑人落后",
+    "title": "商界领袖警告AI热潮可能让美国黑人落后"
   },
   "news:id:c5a90d32d8": {
     "engine": "zh-v1",
@@ -1062,10 +1561,10 @@
   },
   "news:id:c807e6ca61": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-05T09:20:52+09:00",
-    "src_hash": "ffec6453a1098fdaaf6e9711f17449b7856bfdad04a8f51b55b6b1460cae8b22",
-    "summary": "经历英伟达负面新闻缠身的一周后，特朗普前往亚利桑那强调AI热潮带来的就业",
-    "title": "经历英伟达负面新闻缠身的一周后，特朗普前往亚利桑那强调AI热潮带来的就业"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "52e218aa2fadc443e99db71d8242af2a3bccf2f1323e167ea8abe6d678a488c2",
+    "summary": "英伟达风波一周后，特朗普在亚利桑那强调AI热潮带来的就业",
+    "title": "英伟达风波一周后，特朗普在亚利桑那强调AI热潮带来的就业"
   },
   "news:id:c836bc361e": {
     "engine": "zh-v1",
@@ -1081,12 +1580,19 @@
     "summary": "AI帮助研究人员在博物馆冷冻蝙蝠中发现新型冠状病毒",
     "title": "AI帮助研究人员在博物馆冷冻蝙蝠中发现新型冠状病毒"
   },
-  "news:id:c9c66f3309": {
+  "news:id:c9282b4e4a": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "6b170ec3b626f9fbf823b936593afdbd23a5176191411c03ec581e305644d821",
-    "summary": "特斯拉Fremont种族歧视案败诉在即，赔偿无上限",
-    "title": "特斯拉Fremont种族歧视案败诉在即，赔偿无上限"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e2c91fc70002541eac1075c7cd817294d3cd2c436240743e50c0d229385981fe",
+    "summary": "马斯克称AI奇点“已到来”，比特币价格突然暴跌",
+    "title": "马斯克称AI奇点“已到来”，比特币价格突然暴跌"
+  },
+  "news:id:ca89cf2c81": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b5ff3e1aa681738188b1fcfbd384b93f0f6545b4a2a612c1d034ca0514d2a1df",
+    "summary": "Chamberlain正给自己永久使用你数据的许可，并可能用于训练AI",
+    "title": "Chamberlain正给自己永久使用你数据的许可，并可能用于训练AI"
   },
   "news:id:ca9182ba95": {
     "engine": "zh-v1",
@@ -1101,6 +1607,13 @@
     "src_hash": "f1f8c5b3071067da5abe06f24e64c142e9696aa66d96f6fe723ac22ecd828fbd",
     "summary": "特斯拉年底前与SpaceX合并？布莱克预测每股500美元，但SPCX或跌20%",
     "title": "特斯拉年底前与SpaceX合并？布莱克预测每股500美元，但SPCX或跌20%"
+  },
+  "news:id:ccd7695be9": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "09f10d47f8a587c833392174a8690b8baaf59d37502ce2ddeb778b6d860d0845",
+    "summary": "她为前夫及其家人花了数百万，然后他们残忍杀害了她",
+    "title": "她为前夫及其家人花了数百万，然后他们残忍杀害了她"
   },
   "news:id:cd47f2e107": {
     "engine": "zh-v1",
@@ -1130,6 +1643,13 @@
     "summary": "纽约市在致命事故后将禁止快速电动自行车",
     "title": "纽约市在致命事故后将禁止快速电动自行车"
   },
+  "news:id:ceb3d42e84": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8391d0500fd1ec08e3404d9310a5aefb37cab456910f8d1dc7ed764556116045",
+    "summary": "以色列称在叙利亚南部击毙武装分子",
+    "title": "以色列称在叙利亚南部击毙武装分子"
+  },
   "news:id:cef7a52eb0": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1144,12 +1664,47 @@
     "summary": "明尼苏达州的杰克·约翰逊在重新计票确认获胜后成为第260位民主党众议员",
     "title": "明尼苏达州的杰克·约翰逊在重新计票确认获胜后成为第260位民主党众议员"
   },
+  "news:id:cfdef36c6c": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8652b97c849b32fa3ceeb8abc35b8c66338a2502fb10e1cfed17d934409be813",
+    "summary": "黄仁勋在国会受质询次日，特朗普为其辩护",
+    "title": "黄仁勋在国会受质询次日，特朗普为其辩护"
+  },
+  "news:id:d01b4486b0": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "6835ff1f4cac77927c763cada16af10af36a5f6843f470a0690b6c724a70d6d1",
+    "summary": "黄仁勋华盛顿一周的最大爆料",
+    "title": "黄仁勋华盛顿一周的最大爆料"
+  },
+  "news:id:d2f142f8a5": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0c3c1ea94fe85b26bdf1cecd80ef822ed1a410f25681e7899ea2a75559e95e0b",
+    "summary": "播客：马斯克在股东大会上让特斯拉律师紧张",
+    "title": "播客：马斯克在股东大会上让特斯拉律师紧张"
+  },
+  "news:id:d385dc4277": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1d1a5afbd9fbad1563eb20f1bd1c70d062bd2b7d6a42e74633389f8be658d9a4",
+    "summary": "马斯克称AI和机器人公司将“比美国经济还大”，特斯拉股价“会值很多钱”",
+    "title": "马斯克称AI和机器人公司将“比美国经济还大”，特斯拉股价“会值很多钱”"
+  },
   "news:id:d5949578ad": {
     "engine": "zh-v1",
     "generated_at": "2026-12-04T09:17:17+09:00",
     "src_hash": "7da8f8c48cc129071ac79e81eacc6d3c43bf370db89cf763d772c1a3e3777720",
     "summary": "本以为特斯拉要失去欧洲，数据却不是这样",
     "title": "本以为特斯拉要失去欧洲，数据却不是这样"
+  },
+  "news:id:d9b389f325": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7c1c9e8d5dd59a72b2997df25d1965cde1473bdda646f1c659a0ba09ea426500",
+    "summary": "英伟达披露内部保障机制失灵后推迟10-Q，投资者还有什么不知道？",
+    "title": "英伟达披露内部保障机制失灵后推迟10-Q，投资者还有什么不知道？"
   },
   "news:id:da156380fc": {
     "engine": "zh-v1",
@@ -1158,12 +1713,33 @@
     "summary": "英伟达CEO黄仁勋参议院证词的3个要点",
     "title": "英伟达CEO黄仁勋参议院证词的3个要点"
   },
+  "news:id:da454415fa": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3b09360aec01ed03b75dacd11be9045b1b6420235b04aa0f2e4a7d99aad43074",
+    "summary": "黄仁勋正成为英伟达股票最大的风险",
+    "title": "黄仁勋正成为英伟达股票最大的风险"
+  },
   "news:id:daf0e214dd": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "537c5d8ef48775279d12e7d4fdcdcc805c96b7ee7ac5589f2c16ec5003987778",
     "summary": "美国国安局称AI实验室发现了加密工具中的漏洞",
     "title": "美国国安局称AI实验室发现了加密工具中的漏洞"
+  },
+  "news:id:db63455caa": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "212898b0ffc5aa2647804d70e7c37ab739c282665021d045df4b9c0bc735f177",
+    "summary": "英伟达是2026年表现最差的芯片股，美光领跑",
+    "title": "英伟达是2026年表现最差的芯片股，美光领跑"
+  },
+  "news:id:dd44446a66": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ed14a3be3ac8b1092da38300c7e7ee7e73c29aaa236550b53b3c44b7a2366c29",
+    "summary": "首部完全由AI制作的电影上映，好莱坞正与技术应用扩大博弈",
+    "title": "首部完全由AI制作的电影上映，好莱坞正与技术应用扩大博弈"
   },
   "news:id:ddbe916ea0": {
     "engine": "zh-v1",
@@ -1172,12 +1748,47 @@
     "summary": "被问及是否抄底比特币，马斯克称BTC是“极好的人造稀缺”",
     "title": "被问及是否抄底比特币，马斯克称BTC是“极好的人造稀缺”"
   },
+  "news:id:df1e7e81a1": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "460248bdaf4479df5b2acc7b0429ed660122fdbd18ab962a84b3ca5fe0d1bbcf",
+    "summary": "委内瑞拉2024年总统选举获胜者埃德蒙多·冈萨雷斯回国",
+    "title": "委内瑞拉2024年总统选举获胜者埃德蒙多·冈萨雷斯回国"
+  },
+  "news:id:df4b60e21b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5334bd4e0e0e7115feef85b3b815fdc18874636f005bea0c3d192dd4c5b3dee2",
+    "summary": "Claude仍会中旧的越狱漏洞",
+    "title": "Claude仍会中旧的越狱漏洞"
+  },
+  "news:id:e06eb363be": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4a7d9760b6018995287443f7f1b3a517e8caa739321c0a986e7d3ff963ccd3a3",
+    "summary": "镜头背后：SpaceX、佩肯岛和来自德州的警告（音频）",
+    "title": "镜头背后：SpaceX、佩肯岛和来自德州的警告（音频）"
+  },
   "news:id:e166dcb041": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "3eaa6802110828840b1babcde640d5bbfcb459062f62cebf3bd8281e1e875850",
     "summary": "特朗普将为台积电亚利桑那扩建项目动工，该项目是美国芯片制造推动的核心",
     "title": "特朗普将为台积电亚利桑那扩建项目动工，该项目是美国芯片制造推动的核心"
+  },
+  "news:id:e1b4f4f2af": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ae6165e3d57c28469015770ab0bb0bb213def7d1c85cc9b2907b6a000fbf34e8",
+    "summary": "台积电为亚利桑那工厂追加1000亿美元，因为大家都渴求芯片",
+    "title": "台积电为亚利桑那工厂追加1000亿美元，因为大家都渴求芯片"
+  },
+  "news:id:e52ed6be46": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "763a9b56295579d839e5470658d8b16dd665c24765a2bcc20d5f7ffb9e5dc678",
+    "summary": "Android 18为Pixel锁屏快捷方式和通知角标准备升级，尚未上线[图集]",
+    "title": "Android 18为Pixel锁屏快捷方式和通知角标准备升级，尚未上线[图集]"
   },
   "news:id:e644e1f61b": {
     "engine": "zh-v1",
@@ -1200,6 +1811,13 @@
     "summary": "特斯拉CEO马斯克警告Cybercab的风险：“出租车生活很艰难”",
     "title": "特斯拉CEO马斯克警告Cybercab的风险：“出租车生活很艰难”"
   },
+  "news:id:e9ff3a72cd": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "a4cd9af4e848fca32a316ae3d770093527a11d3942c1a9aacb5d156a3399ec76",
+    "summary": "英伟达在新的SEC文件中指责自家高层，黄仁勋调查仍在继续",
+    "title": "英伟达在新的SEC文件中指责自家高层，黄仁勋调查仍在继续"
+  },
   "news:id:ea4eb6f77e": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1221,6 +1839,13 @@
     "summary": "Googlebook现在可以重新映射Caps Lock键",
     "title": "Googlebook现在可以重新映射Caps Lock键"
   },
+  "news:id:ee71ebbc66": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "583fc3903c4ec164397e9090410061faedbb287add5eae04944db9966db21dc0",
+    "summary": "英伟达董事会调查黄仁勋和前销售主管Puri的违规行为",
+    "title": "英伟达董事会调查黄仁勋和前销售主管Puri的违规行为"
+  },
   "news:id:ee92726698": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1235,19 +1860,19 @@
     "summary": "为何AI对加密的威胁对网络安全股是好消息",
     "title": "为何AI对加密的威胁对网络安全股是好消息"
   },
-  "news:id:f024c6b9b0": {
+  "news:id:f01b6db4f6": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "a5888a9dcc3bd426972bf8941ad305fed176cdc8b92e817a34a8b86fea340d21",
-    "summary": "遭反对后，马斯克称仍有可能挽救特斯拉Cybertruck",
-    "title": "遭反对后，马斯克称仍有可能挽救特斯拉Cybertruck"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "f1d1fca18510d5d2a442e34cf0f45df060abf3f198bcf25c8fd8f065cd11ff82",
+    "summary": "马斯克称比特币面临“无即时风险”，AI加密安全担忧加剧",
+    "title": "马斯克称比特币面临“无即时风险”，AI加密安全担忧加剧"
   },
-  "news:id:f05d7a69a8": {
+  "news:id:f0212bb3a6": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "86ef7861d4ea645ffdd230e3cdd4d2df00151cf837d62df8efd0a7484923205e",
-    "summary": "沃伦参议员称特朗普持有英伟达股票是“巨大腐败丑闻”",
-    "title": "沃伦参议员称特朗普持有英伟达股票是“巨大腐败丑闻”"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bda7af969d68bf5357087ab04d72eeed89bdf891c08de714ac2734e6202df424",
+    "summary": "俄罗斯顶级核武器中心爆炸致5人死亡，官员称",
+    "title": "俄罗斯顶级核武器中心爆炸致5人死亡，官员称"
   },
   "news:id:f5f249d4dd": {
     "engine": "zh-v1",
@@ -1270,12 +1895,19 @@
     "summary": "AI生成的数学内容问题百出，人类正试图用AI来修复",
     "title": "AI生成的数学内容问题百出，人类正试图用AI来修复"
   },
-  "news:id:f73d56abc4": {
+  "news:id:f7ac9e2521": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "9002ef2027b6969adc15e2ed5f286b6dc4b449fa4fda5bb288fafea0f8a1e3fc",
-    "summary": "据报特斯拉砍掉AI4.5芯片，汽车没有下一代电脑",
-    "title": "据报特斯拉砍掉AI4.5芯片，汽车没有下一代电脑"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b09404a9fbad952d340b25e0e1b1f3f33e45e27e84f471057df595f0209981e4",
+    "summary": "报道：OpenAI在计划IPO之际财务承压",
+    "title": "报道：OpenAI在计划IPO之际财务承压"
+  },
+  "news:id:f7fc9cd69e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e8c28993cdcb9149877c49ecd0630d0580acfdf1c7bac3bcdaa1696a20f16b3f",
+    "summary": "AI素养不等于AI教育",
+    "title": "AI素养不等于AI教育"
   },
   "news:id:f8f39ba9d9": {
     "engine": "zh-v1",
@@ -1284,12 +1916,82 @@
     "summary": "俄罗斯核武器研究机构五名员工在不明事件中死亡",
     "title": "俄罗斯核武器研究机构五名员工在不明事件中死亡"
   },
-  "news:title:2 seriously hurt in multi-vehicle crash involving semi near Tesla Gigafactory": {
+  "news:id:f9603a34ba": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "afaad2de156876f861979d1ca8098bdc34379a6247addaab10a8c3c0ba859254",
-    "summary": "特斯拉超级工厂附近半挂车多车相撞，2人重伤",
-    "title": "特斯拉超级工厂附近半挂车多车相撞，2人重伤"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5f79c5e1cb897aa0fa2e72411f01438201a0428e7c51f0addd7a6436948906ee",
+    "summary": "Anthropic、OpenAI因AI智能体逃逸面临欧盟正式调查",
+    "title": "Anthropic、OpenAI因AI智能体逃逸面临欧盟正式调查"
+  },
+  "news:id:f9a419f0cd": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ebff7e33a18b1d050ecf15f9a9ea0ed40297dc60d683e0af800fbee31670ec13",
+    "summary": "英伟达调查前销售主管与超微高管的关系，推迟10-Q提交",
+    "title": "英伟达调查前销售主管与超微高管的关系，推迟10-Q提交"
+  },
+  "news:id:f9c2542036": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2b6df78ca4a71ca192c58f47a35d07f50e4298a23ff358e40c4c3ef9f4713fed",
+    "summary": "英伟达不该大到不能倒",
+    "title": "英伟达不该大到不能倒"
+  },
+  "news:id:fbbfef24f0": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "af73c93e384051c20822f1c63f378aff659eeb11401ba2fb87ce8740a66dce77",
+    "summary": "特朗普出席台积电亚利桑那芯片园区奠基仪式",
+    "title": "特朗普出席台积电亚利桑那芯片园区奠基仪式"
+  },
+  "news:id:fbd1faa3a3": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "96b789590083029c4a5aa08b30450421a348c5492ddd3ece6d3064e64c320f7c",
+    "summary": "特斯拉Semi曾让这位评测者怀疑，如今他认为它能改变格局",
+    "title": "特斯拉Semi曾让这位评测者怀疑，如今他认为它能改变格局"
+  },
+  "news:id:fbe1df483a": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "dc08601ead139373c2234edc4b63bf7523b46633eb950e8fe132432b120fd619",
+    "summary": "最高法院允许对胡德堡枪击案凶手执行死刑",
+    "title": "最高法院允许对胡德堡枪击案凶手执行死刑"
+  },
+  "news:id:fbeb9409dc": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9cfcb75e604348688fb27e395c6840442bb420d3ba78615692a9385f50d50cb1",
+    "summary": "特朗普追授爵士传奇比莉·哈乐黛赦免",
+    "title": "特朗普追授爵士传奇比莉·哈乐黛赦免"
+  },
+  "news:id:fc11d1b941": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0c70e22eeb515d390d0ad0506829d5c709c7c114eb04577946bba4d71e20bdd9",
+    "summary": "英伟达以内部控制缺陷为由推迟SEC报告",
+    "title": "英伟达以内部控制缺陷为由推迟SEC报告"
+  },
+  "news:id:ff12b2f77a": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "35f0430e3c0173bb62b24e77eb3956f426f8af8eff495e930c75e964f9ca7859",
+    "summary": "沃伦·巴菲特在小型仪式中下葬，其子告诉美联社",
+    "title": "沃伦·巴菲特在小型仪式中下葬，其子告诉美联社"
+  },
+  "news:title:'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "516796dbbf05002c21f88748aea8d26cdb02d886941e32096143b912c2ce5da5",
+    "summary": "“相当愚蠢”：FEC文件显示马斯克2026年选举捐款超500 million美元",
+    "title": "“相当愚蠢”：FEC文件显示马斯克2026年选举捐款超500 million美元"
+  },
+  "news:title:2 arrested after Elko New Market police chief Craig Bell killed confronting \"prowler\" in Minneapolis, sources say": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c5e56d89e6349853cccfe722d6bbcee4768e07862a44a5b221c118945135d222",
+    "summary": "明尼阿波利斯一名警察局长追查“窥探者”时遇害，2人被捕",
+    "title": "明尼阿波利斯一名警察局长追查“窥探者”时遇害，2人被捕"
   },
   "news:title:3 takeaways from Nvidia CEO Jensen Huang's Senate testimony": {
     "engine": "zh-v1",
@@ -1297,6 +1999,13 @@
     "src_hash": "60a950a2c71b3650cc4da335b9918fdefb3044811772a4ff42f08044af715dce",
     "summary": "英伟达CEO黄仁勋参议院证词的3个要点",
     "title": "英伟达CEO黄仁勋参议院证词的3个要点"
+  },
+  "news:title:A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5591aa339381bf78da8af2947aad9a6658192b0d6ccf48336f053040cb5232f8",
+    "summary": "SpaceX交易可能回报特斯拉股东，需要关注什么",
+    "title": "SpaceX交易可能回报特斯拉股东，需要关注什么"
   },
   "news:title:A former textile factory in Lithuania aims to become Europe’s largest tech campus": {
     "engine": "zh-v1",
@@ -1311,6 +2020,13 @@
     "src_hash": "4c555f8b59feff7e9f31c266c28ff1abc6b1bcf0217071110efd4d9c576bdebb",
     "summary": "尽管有英伟达兜底，31亿美元AI芯片贷款仍陷停滞",
     "title": "尽管有英伟达兜底，31亿美元AI芯片贷款仍陷停滞"
+  },
+  "news:title:AI Literacy Is Not the Same as AI Education": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e8c28993cdcb9149877c49ecd0630d0580acfdf1c7bac3bcdaa1696a20f16b3f",
+    "summary": "AI素养不等于AI教育",
+    "title": "AI素养不等于AI教育"
   },
   "news:title:AI agents can save you money — but this is what you have to give up": {
     "engine": "zh-v1",
@@ -1340,12 +2056,47 @@
     "summary": "AI生成的数学内容问题百出，人类正试图用AI来修复",
     "title": "AI生成的数学内容问题百出，人类正试图用AI来修复"
   },
-  "news:title:AMD gives Ryzen 8000 lineup a second run with 7 new variants": {
+  "news:title:Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "7054f21f202ad5aa3c07b886f1fd7b811bb2b013af9d97e00f928ed8a359477d",
-    "summary": "AMD让Ryzen 8000系列再战一轮，新增7款型号",
-    "title": "AMD让Ryzen 8000系列再战一轮，新增7款型号"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3958b0ecfa16f080dd4a6617b130a91812be43ac58c8284a7b786abc26425b30",
+    "summary": "据称在AI协助下，中国入侵了多个美国机构",
+    "title": "据称在AI协助下，中国入侵了多个美国机构"
+  },
+  "news:title:Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c27970abf81849759649db2a3f853b9c7017ff3de9f39f745fa55a87c2caec02",
+    "summary": "空军飞行员在F-16坠入霍尔木兹海峡后获救",
+    "title": "空军飞行员在F-16坠入霍尔木兹海峡后获救"
+  },
+  "news:title:Amanda Seyfried Heard Her Chapped Lips Are ‘Slightly Iconic’": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8b29b0e8c6ae47db038c6ab4d245c5727bd4af01837bdde97bdfcae1e451ffa5",
+    "summary": "阿曼达·塞弗里德听说自己干裂的嘴唇“略显标志性”",
+    "title": "阿曼达·塞弗里德听说自己干裂的嘴唇“略显标志性”"
+  },
+  "news:title:Analysis: Trump's total backing for Nvidia's boss comes with stark political risk": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9e1580bf576e1be31138acb4a689c4b4aea553e5afe7a76fef8206de954ca976",
+    "summary": "分析：特朗普全力支持英伟达老板带来明显政治风险",
+    "title": "分析：特朗普全力支持英伟达老板带来明显政治风险"
+  },
+  "news:title:Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "763a9b56295579d839e5470658d8b16dd665c24765a2bcc20d5f7ffb9e5dc678",
+    "summary": "Android 18为Pixel锁屏快捷方式和通知角标准备升级，尚未上线[图集]",
+    "title": "Android 18为Pixel锁屏快捷方式和通知角标准备升级，尚未上线[图集]"
+  },
+  "news:title:Anthropic cofounder says most of this year's Claude models were trained with a lot less compute": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "18dd45b64b8761dd49073e79edfd900e978ee1bbe7e7d5ed5805bdc27cf04628",
+    "summary": "Anthropic联合创始人称今年大多数Claude模型用的算力少得多",
+    "title": "Anthropic联合创始人称今年大多数Claude模型用的算力少得多"
   },
   "news:title:Anthropic vs. SpaceX: Which Stock Will Rise 100% First?": {
     "engine": "zh-v1",
@@ -1353,6 +2104,27 @@
     "src_hash": "6e7c0f0a34ea5558d543e906a07d89c5dcbf167a2277171656316443155d2ffd",
     "summary": "Anthropic对比SpaceX：哪只股票会先涨100%？",
     "title": "Anthropic对比SpaceX：哪只股票会先涨100%？"
+  },
+  "news:title:Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5f79c5e1cb897aa0fa2e72411f01438201a0428e7c51f0addd7a6436948906ee",
+    "summary": "Anthropic、OpenAI因AI智能体逃逸面临欧盟正式调查",
+    "title": "Anthropic、OpenAI因AI智能体逃逸面临欧盟正式调查"
+  },
+  "news:title:Arizona residents push back on Elon Musk's SpaceX project": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9732edae63c7d1964ecc0b7b677f1516ab5e70e06afa7daa69bb4710e725bcdb",
+    "summary": "亚利桑那居民反对马斯克的SpaceX项目",
+    "title": "亚利桑那居民反对马斯克的SpaceX项目"
+  },
+  "news:title:Ars Live: How to make sure AI benefits society": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "24a47f3002f8e2694a91b10b177db4a67f0c0ccccc72b6e2c13a36deb9289dae",
+    "summary": "Ars直播：如何确保AI造福社会",
+    "title": "Ars直播：如何确保AI造福社会"
   },
   "news:title:Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’": {
     "engine": "zh-v1",
@@ -1382,6 +2154,20 @@
     "summary": "BBC负责人警告英国媒体面临“真正的危险”，BBC经费之争持续",
     "title": "BBC负责人警告英国媒体面临“真正的危险”，BBC经费之争持续"
   },
+  "news:title:BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5a451ba573b00bcd6b1161ef79b57871ed8bfb0461c701922fe683ee6ae0bd90",
+    "summary": "BBC负责人警告，执照费决定临近，英国媒体面临“真正风险”",
+    "title": "BBC负责人警告，执照费决定临近，英国媒体面临“真正风险”"
+  },
+  "news:title:Behind The Lens: SpaceX, Pecan Island and a warning from Texas (audio)": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4a7d9760b6018995287443f7f1b3a517e8caa739321c0a986e7d3ff963ccd3a3",
+    "summary": "镜头背后：SpaceX、佩肯岛和来自德州的警告（音频）",
+    "title": "镜头背后：SpaceX、佩肯岛和来自德州的警告（音频）"
+  },
   "news:title:Bill Gates says AI should be next Congress’ ‘highest priority’": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1396,12 +2182,47 @@
     "summary": "因担忧AI破解加密，比特币跌至两年低点",
     "title": "因担忧AI破解加密，比特币跌至两年低点"
   },
+  "news:title:Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "91fabc3cc80a492aa6daa3f567bf6dfa0639f7006134f0dfe7353cc2ca2a1436",
+    "summary": "研究人员称，被列入黑名单的中国AI公司通过依赖英伟达芯片的公司训练模型",
+    "title": "研究人员称，被列入黑名单的中国AI公司通过依赖英伟达芯片的公司训练模型"
+  },
+  "news:title:Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bda7af969d68bf5357087ab04d72eeed89bdf891c08de714ac2734e6202df424",
+    "summary": "俄罗斯顶级核武器中心爆炸致5人死亡，官员称",
+    "title": "俄罗斯顶级核武器中心爆炸致5人死亡，官员称"
+  },
+  "news:title:Business leaders warn AI boom could be leaving Black Americans behind": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "cf38d0d110bfd74160753d6c5dfe1281e839bf311229fe7bc39b84c736cb2822",
+    "summary": "商界领袖警告AI热潮可能让美国黑人落后",
+    "title": "商界领袖警告AI热潮可能让美国黑人落后"
+  },
+  "news:title:California Judge Likely to Rule Against Tesla in Racism Case": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ce2b465019c4bab0f1b68764260752e71cc6e72b0e643285410418a980730edf",
+    "summary": "加州法官可能在种族歧视案中判特斯拉败诉",
+    "title": "加州法官可能在种族歧视案中判特斯拉败诉"
+  },
   "news:title:California attorney general says he will no longer defend the death penalty": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "fd5b16b67194702390496edb05b761d1e3ad09398da8af2231e685dc816eaf26",
     "summary": "加州总检察长称将不再为死刑辩护",
     "title": "加州总检察长称将不再为死刑辩护"
+  },
+  "news:title:California to chatbot-weary customers: Starting in 2027, you can demand a human agent": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9561f5e25b154f773a05308771949863fd0894c04b74b30e73dd68ef9fed55be",
+    "summary": "加州：2027年起，厌倦聊天机器人的客户可要求人工客服",
+    "title": "加州：2027年起，厌倦聊天机器人的客户可要求人工客服"
   },
   "news:title:Canadian streamer detained by ICE days after ‘little ride down’ L.A. River during storm": {
     "engine": "zh-v1",
@@ -1410,12 +2231,12 @@
     "summary": "加拿大主播在暴风雨中“洛杉矶河小骑行”几天后被ICE拘留",
     "title": "加拿大主播在暴风雨中“洛杉矶河小骑行”几天后被ICE拘留"
   },
-  "news:title:Carney abandons 2030 climate target as his major projects bill advances": {
+  "news:title:Chamberlain is giving itself a permanent license to your data and may use it to train AI": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "8e60d2bc8d7517ca9945199381ed0018eb74d71dd39402d04aa635c4fbd2430f",
-    "summary": "卡尼放弃2030年气候目标，其重大项目法案推进",
-    "title": "卡尼放弃2030年气候目标，其重大项目法案推进"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b5ff3e1aa681738188b1fcfbd384b93f0f6545b4a2a612c1d034ca0514d2a1df",
+    "summary": "Chamberlain正给自己永久使用你数据的许可，并可能用于训练AI",
+    "title": "Chamberlain正给自己永久使用你数据的许可，并可能用于训练AI"
   },
   "news:title:China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas": {
     "engine": "zh-v1",
@@ -1424,12 +2245,33 @@
     "summary": "中国整治泛滥的“低俗”和“同质化”AI微短剧",
     "title": "中国整治泛滥的“低俗”和“同质化”AI微短剧"
   },
+  "news:title:China-linked hackers used AI to breach US agencies, NYT reports": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5c4a2da419e05bf331d7e702acf87db9968366940b51827622c0937c5b987679",
+    "summary": "《纽约时报》：与中国有关的黑客利用AI入侵美国机构",
+    "title": "《纽约时报》：与中国有关的黑客利用AI入侵美国机构"
+  },
+  "news:title:Claude still falls for old jailbreak exploits": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5334bd4e0e0e7115feef85b3b815fdc18874636f005bea0c3d192dd4c5b3dee2",
+    "summary": "Claude仍会中旧的越狱漏洞",
+    "title": "Claude仍会中旧的越狱漏洞"
+  },
   "news:title:Congress embraces oversight of Nvidia after years of deference to Trump": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "464acd59bacc414206e2c55818eca6e7d5e8b16d3d765e7445b2c9ea977a45f8",
     "summary": "国会在多年对特朗普顺从后开始监督英伟达",
     "title": "国会在多年对特朗普顺从后开始监督英伟达"
+  },
+  "news:title:Could $25,000 Invested in Anthropic Help You Retire Early?": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4c5a962d94dbcc025e2af4bde47afe4edd14c863c509edcec5313c8b6fa888cd",
+    "summary": "25,000美元投资Anthropic能让你提前退休吗？",
+    "title": "25,000美元投资Anthropic能让你提前退休吗？"
   },
   "news:title:Could Buying SpaceX Stock for Your Kids Today Set Them Up for Life?": {
     "engine": "zh-v1",
@@ -1438,12 +2280,33 @@
     "summary": "现在为孩子买SpaceX股票能让他们一生无忧吗？",
     "title": "现在为孩子买SpaceX股票能让他们一生无忧吗？"
   },
+  "news:title:Cuba condemns plane dropping leaflets for 'violation' of its airspace": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "55373ffb9f5fea59026902b002ba23b78634b83d04c895b16f3e19b129f37fa2",
+    "summary": "古巴谴责飞机散发传单是“侵犯”其领空",
+    "title": "古巴谴责飞机散发传单是“侵犯”其领空"
+  },
+  "news:title:Did AI rediscover a cryptographic attack NSA had known since 2015?": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "36252984f95629113133ae91ba1a14bc48825b3cc703a29edb0e361cf67bd788",
+    "summary": "AI是否重新发现了NSA自2015年就知道的密码攻击？",
+    "title": "AI是否重新发现了NSA自2015年就知道的密码攻击？"
+  },
   "news:title:DoorDash says customer data exposed in AI-assisted breach": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "6a0590352b9859331c453dbdaff5596713483463ceb8dc6a326a9555deccfef3",
     "summary": "DoorDash称客户数据在AI辅助的入侵中泄露",
     "title": "DoorDash称客户数据在AI辅助的入侵中泄露"
+  },
+  "news:title:Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "364c9eb3ff5fa9e777eda217090f0741803804ae99603c270d75b06618278d56",
+    "summary": "艾森科特希望下周组成以色列新政府",
+    "title": "艾森科特希望下周组成以色列新政府"
   },
   "news:title:El Niño Drives Peru’s Anchovies Out of Reach": {
     "engine": "zh-v1",
@@ -1459,12 +2322,26 @@
     "summary": "下跌9%后，马斯克支持比特币的长期前景",
     "title": "下跌9%后，马斯克支持比特币的长期前景"
   },
+  "news:title:Elon Musk Declares The AI Singularity Is ‘Here’ As Bitcoin Price Goes Into Sudden Free Fall": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e2c91fc70002541eac1075c7cd817294d3cd2c436240743e50c0d229385981fe",
+    "summary": "马斯克称AI奇点“已到来”，比特币价格突然暴跌",
+    "title": "马斯克称AI奇点“已到来”，比特币价格突然暴跌"
+  },
   "news:title:Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "6c8afcc748af92638079d6e385860ae7ce8de550eeb7782b5ca151c4c5501dce",
     "summary": "马斯克刚给SpaceX股票带来好消息，但有个前提",
     "title": "马斯克刚给SpaceX股票带来好消息，但有个前提"
+  },
+  "news:title:Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "f1d1fca18510d5d2a442e34cf0f45df060abf3f198bcf25c8fd8f065cd11ff82",
+    "summary": "马斯克称比特币面临“无即时风险”，AI加密安全担忧加剧",
+    "title": "马斯克称比特币面临“无即时风险”，AI加密安全担忧加剧"
   },
   "news:title:Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash": {
     "engine": "zh-v1",
@@ -1480,6 +2357,13 @@
     "summary": "马斯克在股东大会上透露Optimus开放订购的日期",
     "title": "马斯克在股东大会上透露Optimus开放订购的日期"
   },
+  "news:title:Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d113f81084d2c6cbde7f07825955062badaa1d8f64a6bdaa8be30ecf22ce7cd1",
+    "summary": "马斯克承认数百万辆特斯拉HW3汽车搭载了有缺陷的芯片",
+    "title": "马斯克承认数百万辆特斯拉HW3汽车搭载了有缺陷的芯片"
+  },
   "news:title:Elon Musk just predicted the end of money. You may have 10 years to prepare": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1487,12 +2371,33 @@
     "summary": "马斯克刚刚预言货币的终结，你可能有10年时间做准备",
     "title": "马斯克刚刚预言货币的终结，你可能有10年时间做准备"
   },
+  "news:title:Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1d1a5afbd9fbad1563eb20f1bd1c70d062bd2b7d6a42e74633389f8be658d9a4",
+    "summary": "马斯克称AI和机器人公司将“比美国经济还大”，特斯拉股价“会值很多钱”",
+    "title": "马斯克称AI和机器人公司将“比美国经济还大”，特斯拉股价“会值很多钱”"
+  },
   "news:title:Elon Musk’s DOGE cost the Energy Department $235 million to pay workers to stay home": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "5caae9a8b629275da3218eb1427285a831e094b61a1de340f39fde9f1d3b0a3c",
     "summary": "马斯克的DOGE让能源部花235百万美元付钱让员工在家待命",
     "title": "马斯克的DOGE让能源部花235百万美元付钱让员工在家待命"
+  },
+  "news:title:Elon Musk’s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b055199b5957da9c04a4e377e07e2fd23ae28b917997039334fe66115c65b728",
+    "summary": "报道：特斯拉因内存问题放弃AI4.5芯片，转向AI5和AI6",
+    "title": "报道：特斯拉因内存问题放弃AI4.5芯片，转向AI5和AI6"
+  },
+  "news:title:Essay | The Literary World Is in Denial About AI": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e31c444cad6c2a8f959010f6731249b83480562d1f06660a34b7f1df9e18a188",
+    "summary": "随笔｜文学界对AI视而不见",
+    "title": "随笔｜文学界对AI视而不见"
   },
   "news:title:Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue": {
     "engine": "zh-v1",
@@ -1508,6 +2413,27 @@
     "summary": "流亡的反对派领袖埃德蒙多·冈萨雷斯返回委内瑞拉",
     "title": "流亡的反对派领袖埃德蒙多·冈萨雷斯返回委内瑞拉"
   },
+  "news:title:Expanding AI access for California’s public servants": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8664ba95d78b5b5bf67ac7ec7d3eaeb64b55ed297ad61aed3801183502155df3",
+    "summary": "为加州公务员扩大AI使用渠道",
+    "title": "为加州公务员扩大AI使用渠道"
+  },
+  "news:title:FBI interviews former USAID officials about documents newly posted on agency website": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ed03604719bc1aa1cf2cc709b0dae7d2326e29336b7c87401e73788d17028634",
+    "summary": "FBI就机构网站新发布的文件询问前USAID官员",
+    "title": "FBI就机构网站新发布的文件询问前USAID官员"
+  },
+  "news:title:FCC gives SpaceX approval to send 1 million data-center satellites into orbit": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "794ec1981a3fd47c111851d5315e5e294e5aa7b1ebeff2dbf099729adabce512",
+    "summary": "FCC批准SpaceX向轨道发射100万颗数据中心卫星",
+    "title": "FCC批准SpaceX向轨道发射100万颗数据中心卫星"
+  },
   "news:title:Fears over OpenAI missing revenue targets prompt tech sell-off": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1522,6 +2448,20 @@
     "summary": "联邦法官延长对特朗普拟建凯旋门的禁令",
     "title": "联邦法官延长对特朗普拟建凯旋门的禁令"
   },
+  "news:title:Fire breaks out in Chinese traffic tunnel, killing 22": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "4c10dc1ea81d3190623b04cb91028a38d454aa3efb05912749cd2cffed34d677",
+    "summary": "中国一交通隧道起火，造成22人死亡",
+    "title": "中国一交通隧道起火，造成22人死亡"
+  },
+  "news:title:First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ed14a3be3ac8b1092da38300c7e7ee7e73c29aaa236550b53b3c44b7a2366c29",
+    "summary": "首部完全由AI制作的电影上映，好莱坞正与技术应用扩大博弈",
+    "title": "首部完全由AI制作的电影上映，好莱坞正与技术应用扩大博弈"
+  },
   "news:title:Five dead in serious incident at Russian nuclear centre, officials say": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1529,12 +2469,33 @@
     "summary": "官方称俄罗斯核中心发生严重事故，五人死亡",
     "title": "官方称俄罗斯核中心发生严重事故，五人死亡"
   },
+  "news:title:Five killed in explosion at Russian nuclear centre, officials say": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7db05510f8985dbd6b7c77a3644dcf03dbead93b4d34ae0c971dc5cfd1a02c91",
+    "summary": "俄罗斯核中心爆炸致5人死亡，官员称",
+    "title": "俄罗斯核中心爆炸致5人死亡，官员称"
+  },
   "news:title:Five staff at Russian nuclear arms research facility killed in unspecified incident": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "a2848e44e2fd551a06323e50fc1c225ebdc4276b06b36ffccfa499b36bffffe6",
     "summary": "俄罗斯核武器研究机构五名员工在不明事件中死亡",
     "title": "俄罗斯核武器研究机构五名员工在不明事件中死亡"
+  },
+  "news:title:Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "07e766bbd32d82e8b2d9fee736c3dacb4571dcdf5f5a575310ee4748268f1a0e",
+    "summary": "痴迷《嗜血法医》的法医学学生因谋杀被判25年",
+    "title": "痴迷《嗜血法医》的法医学学生因谋杀被判25年"
+  },
+  "news:title:France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3f0e06d65b952f989deb5d2fb27916677daa972309f7974659990af0a558aeeb",
+    "summary": "法国、英国称俄罗斯关于讨论吞并的说法是“拙劣的虚假信息”",
+    "title": "法国、英国称俄罗斯关于讨论吞并的说法是“拙劣的虚假信息”"
   },
   "news:title:Fresh off reelection, Jeff Hurd wants results for district, answers from Nvidia": {
     "engine": "zh-v1",
@@ -1557,6 +2518,13 @@
     "summary": "软件工程师的好消息：马斯克称需要更多工程师",
     "title": "软件工程师的好消息：马斯克称需要更多工程师"
   },
+  "news:title:Google Health 5.14 update rolling out with search function, ‘Today’ updates": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "97e9d0b2328bbba7c74786acc465dba0613f994c1a10f311bf642d3bb71c7d28",
+    "summary": "Google Health 5.14更新推送，新增搜索功能和“今日”更新",
+    "title": "Google Health 5.14更新推送，新增搜索功能和“今日”更新"
+  },
   "news:title:Google gives Googlebook OS some much-needed attention in big December update": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1578,13 +2546,6 @@
     "summary": "香港网红蔡天凤的前夫及其姻亲因残忍谋杀她被定罪",
     "title": "香港网红蔡天凤的前夫及其姻亲因残忍谋杀她被定罪"
   },
-  "news:title:How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "841c544af07a633777159aeca578b7ddac6a22008d92437ef184ea708d5fea7d",
-    "summary": "英伟达间谍丑闻如何揭示我们时代的AI军备竞赛",
-    "title": "英伟达间谍丑闻如何揭示我们时代的AI军备竞赛"
-  },
   "news:title:How to Size Up SpaceX's Lockup Expiry Before Dec. 8": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1592,19 +2553,12 @@
     "summary": "如何评估12月8日前SpaceX的禁售期到期",
     "title": "如何评估12月8日前SpaceX的禁售期到期"
   },
-  "news:title:Huang explains why Nvidia banned Megaspeed in June 2025": {
+  "news:title:Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "87d5b3db88c11e7d677cbb55d097c52c4778da0b46e332d8449d66e0c2404964",
-    "summary": "黄仁勋解释英伟达2025年6月为何封禁Megaspeed",
-    "title": "黄仁勋解释英伟达2025年6月为何封禁Megaspeed"
-  },
-  "news:title:Huang's Nvidia comeback sends troubling message to women, tech leaders say": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "68a7a0e375074e64e074a4543ae9ccd43814a144827161c9cc5461837ee0d6a0",
-    "summary": "女性与科技界领袖称，黄仁勋重返英伟达传递出令人不安的信号",
-    "title": "女性与科技界领袖称，黄仁勋重返英伟达传递出令人不安的信号"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bf9403bfe80a074b4c34403555a0872093ca1a53683587a43c8f464675d9b149",
+    "summary": "黄仁勋证词记录显示他不了解公司关键细节，不清楚Megaspeed为何被列入黑名单",
+    "title": "黄仁勋证词记录显示他不了解公司关键细节，不清楚Megaspeed为何被列入黑名单"
   },
   "news:title:I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.": {
     "engine": "zh-v1",
@@ -1627,12 +2581,26 @@
     "summary": "伊利诺伊州参众两院通过芝加哥熊队球场管理局法案，将送交州长普利兹克",
     "title": "伊利诺伊州参众两院通过芝加哥熊队球场管理局法案，将送交州长普利兹克"
   },
+  "news:title:In new SEC filing, Nvidia faults its own bosses as Huang probe continues": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "a4cd9af4e848fca32a316ae3d770093527a11d3942c1a9aacb5d156a3399ec76",
+    "summary": "英伟达在新的SEC文件中指责自家高层，黄仁勋调查仍在继续",
+    "title": "英伟达在新的SEC文件中指责自家高层，黄仁勋调查仍在继续"
+  },
   "news:title:Indonesian police report at least 62 people killed in Papua unrest": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "10c6d5347be56e525e9405b1c4dd50a659460e13a0f65da6f273c2b0958773a3",
     "summary": "印尼警方称巴布亚骚乱至少造成62人死亡",
     "title": "印尼警方称巴布亚骚乱至少造成62人死亡"
+  },
+  "news:title:Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2f405fda89244ec488aec1a35d049d2e15c86be2ffea1c30e8f9a7802f9e901a",
+    "summary": "武装分子袭击巴基斯坦大型矿业项目并劫持人质，当局称",
+    "title": "武装分子袭击巴基斯坦大型矿业项目并劫持人质，当局称"
   },
   "news:title:Intellectual Debt After Generative AI": {
     "engine": "zh-v1",
@@ -1641,12 +2609,19 @@
     "summary": "生成式AI之后的“知识债务”",
     "title": "生成式AI之后的“知识债务”"
   },
-  "news:title:Jensen Huang says AI chips were smuggled into China in bruising Senate hearing": {
+  "news:title:Israel Says It Killed Armed Militants in Southern Syria": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
-    "summary": "黄仁勋在激烈的参议院听证会上称AI芯片被走私到中国",
-    "title": "黄仁勋在激烈的参议院听证会上称AI芯片被走私到中国"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8391d0500fd1ec08e3404d9310a5aefb37cab456910f8d1dc7ed764556116045",
+    "summary": "以色列称在叙利亚南部击毙武装分子",
+    "title": "以色列称在叙利亚南部击毙武装分子"
+  },
+  "news:title:Jensen Huang Is Becoming Nvidia Stock’s Biggest Risk": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "3b09360aec01ed03b75dacd11be9045b1b6420235b04aa0f2e4a7d99aad43074",
+    "summary": "黄仁勋正成为英伟达股票最大的风险",
+    "title": "黄仁勋正成为英伟达股票最大的风险"
   },
   "news:title:Jensen Huang testimony shows national security commitment, Nvidia says": {
     "engine": "zh-v1",
@@ -1654,6 +2629,20 @@
     "src_hash": "82b593bfa489e464a74ed967c93f3ba569c3c34efd67011748a5a4de03055986",
     "summary": "英伟达称黄仁勋的证词体现了对国家安全的承诺",
     "title": "英伟达称黄仁勋的证词体现了对国家安全的承诺"
+  },
+  "news:title:Jensen Huang’s testimony has made Nvidia’s mess a lot bigger": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "dac928d4b3a4677facfdc61cf8a4d0ad88da24162ac4444c0fc9710470c2264b",
+    "summary": "黄仁勋的证词让英伟达的麻烦更大了",
+    "title": "黄仁勋的证词让英伟达的麻烦更大了"
+  },
+  "news:title:John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "98ef6a7d8e5d93d3d79daeabaf0ad0a10e1acc798a13a1427270bf30787847fb",
+    "summary": "特朗普前国家安全顾问博尔顿在机密文件案中被判刑",
+    "title": "特朗普前国家安全顾问博尔顿在机密文件案中被判刑"
   },
   "news:title:Judge orders ICE to release Princeton Ph.D. student with pending asylum claim": {
     "engine": "zh-v1",
@@ -1669,6 +2658,13 @@
     "summary": "法官暂停华盛顿州跨性别运动禁令",
     "title": "法官暂停华盛顿州跨性别运动禁令"
   },
+  "news:title:Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0298dc04abd73f09ba673d71a157343722e221bda88cc4eca626f53a42aed76c",
+    "summary": "克里姆林宫称俄罗斯一大型核设施5人死亡后一切“在掌控中”",
+    "title": "克里姆林宫称俄罗斯一大型核设施5人死亡后一切“在掌控中”"
+  },
   "news:title:Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1676,12 +2672,19 @@
     "summary": "利奥·赖克说Z世代没有真正的问题（这很搞笑）",
     "title": "利奥·赖克说Z世代没有真正的问题（这很搞笑）"
   },
-  "news:title:Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\"": {
+  "news:title:Man Who Suffered Severe Head Injuries in Subway Attack Has Died": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "33540fa6951e9836c22a3e7c2d75a7381cd06daee494994e8843ae769d4a9c22",
-    "summary": "知情人称拉特尼克及副手阻碍英伟达芯片走私调查：“案件死在商务部”",
-    "title": "知情人称拉特尼克及副手阻碍英伟达芯片走私调查：“案件死在商务部”"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c28e216d1f9725ebe26dae8d1cbe910d9f7334115b6552aba0cafde261431247",
+    "summary": "地铁袭击中头部重伤的男子已死亡",
+    "title": "地铁袭击中头部重伤的男子已死亡"
+  },
+  "news:title:Michael Caine Movies Ranked by Tomatometer": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9ea057463f89c2b9c4791404536e21ce63d8aa90a826d52ecf92ad2357b0d8ee",
+    "summary": "按烂番茄评分排名的迈克尔·凯恩电影",
+    "title": "按烂番茄评分排名的迈克尔·凯恩电影"
   },
   "news:title:Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory": {
     "engine": "zh-v1",
@@ -1697,26 +2700,33 @@
     "summary": "马斯克称黄仁勋参议院听证会是“假的”，少数科技人物为英伟达CEO辩护",
     "title": "马斯克称黄仁勋参议院听证会是“假的”，少数科技人物为英伟达CEO辩护"
   },
-  "news:title:Musk leaves door open to saving Tesla Cybertruck after pushback": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "a5888a9dcc3bd426972bf8941ad305fed176cdc8b92e817a34a8b86fea340d21",
-    "summary": "遭反对后，马斯克称仍有可能挽救特斯拉Cybertruck",
-    "title": "遭反对后，马斯克称仍有可能挽救特斯拉Cybertruck"
-  },
-  "news:title:Musk promises Tesla HW3 owners a discount, not the self-driving they paid for": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "01e5a7433862d39cd2fecc0df7a3a135c339d421ff9cca8ca438fd308f22be9f",
-    "summary": "马斯克向特斯拉HW3车主承诺折扣，而非他们付费买的自动驾驶",
-    "title": "马斯克向特斯拉HW3车主承诺折扣，而非他们付费买的自动驾驶"
-  },
   "news:title:Musk's Starlink says met India security norms amid Ambani rivalry": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "de24b4124a30be15dbccd5c412b680a482ba8fe5d96f99be9563fa47a9298c03",
     "summary": "马斯克的Starlink称在与安巴尼竞争之际已满足印度安全规范",
     "title": "马斯克的Starlink称在与安巴尼竞争之际已满足印度安全规范"
+  },
+  "news:title:My OpenAI Dot made a discovery without me asking": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b787d8caa148205bccb86201d18647a6a63b675613125f4fe173a4dd688d419f",
+    "summary": "我的OpenAI Dot在我没要求的情况下有了发现",
+    "title": "我的OpenAI Dot在我没要求的情况下有了发现"
+  },
+  "news:title:My open letter to Congress about AI | Bill Gates": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d69b1f83c0b96b9bc1cb51a1a5a0b4705f7752a528e2e7d291550c996d496cbf",
+    "summary": "我写给国会的关于AI的公开信｜比尔·盖茨",
+    "title": "我写给国会的关于AI的公开信｜比尔·盖茨"
+  },
+  "news:title:NBC News speaks to chatbot ‘AI Emma’ after viral glitches": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5be83b41b883f5edfb5b39d90ea3ecff73652fa2bb22179f22fc2c908537c07f",
+    "summary": "NBC新闻采访走红故障后的聊天机器人“AI Emma”",
+    "title": "NBC新闻采访走红故障后的聊天机器人“AI Emma”"
   },
   "news:title:NROL-132 Mission": {
     "engine": "zh-v1",
@@ -1767,12 +2777,12 @@
     "summary": "银行巨头称亿万富翁人数创历史新高",
     "title": "银行巨头称亿万富翁人数创历史新高"
   },
-  "news:title:Nvidia CEO faces ridicule and rebuke from both parties over affair scandal": {
+  "news:title:Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e2b53439c8b0b0cc49c27d8e4cebf53cfbe5396161ab5c340da2528cc07f8196",
-    "summary": "英伟达CEO因出轨丑闻遭两党嘲讽与谴责",
-    "title": "英伟达CEO因出轨丑闻遭两党嘲讽与谴责"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "583fc3903c4ec164397e9090410061faedbb287add5eae04944db9966db21dc0",
+    "summary": "英伟达董事会调查黄仁勋和前销售主管Puri的违规行为",
+    "title": "英伟达董事会调查黄仁勋和前销售主管Puri的违规行为"
   },
   "news:title:Nvidia CEO grilled over chip smuggling, alleged spy ties and national security": {
     "engine": "zh-v1",
@@ -1781,12 +2791,40 @@
     "summary": "英伟达CEO因芯片走私、涉嫌间谍关系和国家安全问题被质询",
     "title": "英伟达CEO因芯片走私、涉嫌间谍关系和国家安全问题被质询"
   },
+  "news:title:Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "e928faa51a44acac6d819a5bc4f91521ac07c37a9115586f4a2d5e811832266a",
+    "summary": "英伟达因内部控制存在重大缺陷推迟季度报告",
+    "title": "英伟达因内部控制存在重大缺陷推迟季度报告"
+  },
+  "news:title:Nvidia Delays SEC Report, Cites Internal Control Weaknesses": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0c70e22eeb515d390d0ad0506829d5c709c7c114eb04577946bba4d71e20bdd9",
+    "summary": "英伟达以内部控制缺陷为由推迟SEC报告",
+    "title": "英伟达以内部控制缺陷为由推迟SEC报告"
+  },
+  "news:title:Nvidia Should Not Be Too Big to Fail": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2b6df78ca4a71ca192c58f47a35d07f50e4298a23ff358e40c4c3ef9f4713fed",
+    "summary": "英伟达不该大到不能倒",
+    "title": "英伟达不该大到不能倒"
+  },
   "news:title:Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "9a57a951704a4eca1fa3048e896de3fc46cef6c74ee2075dbdb805eb1bc25d8b",
     "summary": "英伟达股价下跌，原因不只是黄仁勋国会之行受挫",
     "title": "英伟达股价下跌，原因不只是黄仁勋国会之行受挫"
+  },
+  "news:title:Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9c22899972f4ee4fb8753b7a9f543733be65c6582678534aea4395e7d80bb869",
+    "summary": "议员公布黄仁勋众议院证词，英伟达股价继续下跌",
+    "title": "议员公布黄仁勋众议院证词，英伟达股价继续下跌"
   },
   "news:title:Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says": {
     "engine": "zh-v1",
@@ -1802,12 +2840,54 @@
     "summary": "英伟达争议使美中关系复杂化",
     "title": "英伟达争议使美中关系复杂化"
   },
+  "news:title:Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7c1c9e8d5dd59a72b2997df25d1965cde1473bdda646f1c659a0ba09ea426500",
+    "summary": "英伟达披露内部保障机制失灵后推迟10-Q，投资者还有什么不知道？",
+    "title": "英伟达披露内部保障机制失灵后推迟10-Q，投资者还有什么不知道？"
+  },
+  "news:title:Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "84930f4e9b71f91890e3ecb113d31361c8c70d5e77d0d8e22d8b5c6fc667c323",
+    "summary": "英伟达推迟提交10-Q，承认管理层失职，黄仁勋调查压力加大",
+    "title": "英伟达推迟提交10-Q，承认管理层失职，黄仁勋调查压力加大"
+  },
+  "news:title:Nvidia is 2026's worst chip stock as Micron races ahead": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "212898b0ffc5aa2647804d70e7c37ab739c282665021d045df4b9c0bc735f177",
+    "summary": "英伟达是2026年表现最差的芯片股，美光领跑",
+    "title": "英伟达是2026年表现最差的芯片股，美光领跑"
+  },
+  "news:title:Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ebff7e33a18b1d050ecf15f9a9ea0ed40297dc60d683e0af800fbee31670ec13",
+    "summary": "英伟达调查前销售主管与超微高管的关系，推迟10-Q提交",
+    "title": "英伟达调查前销售主管与超微高管的关系，推迟10-Q提交"
+  },
   "news:title:Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "2e9120850e1ebfa453b7b1132768f99a03d26aa34748e0d9cd4c24670defe772",
     "summary": "英伟达律师称中国科技巨头就拟议的芯片销售防护措施向美国政府提供了反馈",
     "title": "英伟达律师称中国科技巨头就拟议的芯片销售防护措施向美国政府提供了反馈"
+  },
+  "news:title:Nvidia says ‘senior management failed’ to report relationships, internal probe is ongoing": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "da5012e4b0c32c3ed064d09e4846a690855b57051df1fc31b4835254edb61386",
+    "summary": "英伟达称“高级管理层未能”报告关系，内部调查仍在进行",
+    "title": "英伟达称“高级管理层未能”报告关系，内部调查仍在进行"
+  },
+  "news:title:Nvidia shares tumble and US markets slide on ongoing AI concerns": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c8a3a9bfc380aa74d44042362083116963819ab8e9036477f78b71b586c4f096",
+    "summary": "AI担忧持续，英伟达股价暴跌，美国股市下滑",
+    "title": "AI担忧持续，英伟达股价暴跌，美国股市下滑"
   },
   "news:title:Nvidia’s Future Is One of Unrelenting Scrutiny": {
     "engine": "zh-v1",
@@ -1816,6 +2896,20 @@
     "summary": "英伟达的未来将面临持续不断的审视",
     "title": "英伟达的未来将面临持续不断的审视"
   },
+  "news:title:OneWeb Launch 21 Mission": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "83a638736ad0f40ecd485783b0c6d5f2ed77b866523154c7f6fb7b5112caa041",
+    "summary": "OneWeb发射21任务",
+    "title": "OneWeb发射21任务"
+  },
+  "news:title:OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b09404a9fbad952d340b25e0e1b1f3f33e45e27e84f471057df595f0209981e4",
+    "summary": "报道：OpenAI在计划IPO之际财务承压",
+    "title": "报道：OpenAI在计划IPO之际财务承压"
+  },
   "news:title:OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1823,12 +2917,54 @@
     "summary": "OpenAI融资困难：“泡沫里的空气已经漏掉”",
     "title": "OpenAI融资困难：“泡沫里的空气已经漏掉”"
   },
+  "news:title:OpenAI is restricting its independent evaluators, Apollo Research exec says": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8a0078052c53c8099312fd794e0d9c13903f9aa903f6f08a2a95efd2e96ea921",
+    "summary": "Apollo Research高管称OpenAI正在限制其独立评估人员",
+    "title": "Apollo Research高管称OpenAI正在限制其独立评估人员"
+  },
+  "news:title:OpenAI tells employees it must ‘lean into the pressures’ of being public company": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "04831426c80a28014d5fc484449e067f1060bdee594398c6283d66ccbda1ccdd",
+    "summary": "OpenAI告诉员工必须“迎接”上市公司的压力",
+    "title": "OpenAI告诉员工必须“迎接”上市公司的压力"
+  },
+  "news:title:OpenAI's matrix multiplication paper solved a harder problem in computer science": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "7e3b388323373d5d4e5eea19a16a37ebf3b166b2514855f63bbca95017ab138e",
+    "summary": "OpenAI的矩阵乘法论文解决了计算机科学中一个更难的问题",
+    "title": "OpenAI的矩阵乘法论文解决了计算机科学中一个更难的问题"
+  },
+  "news:title:OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b11ca16877e5161409a3542d341db0594c4aa33be92deff00ff3964e2934fcf7",
+    "summary": "OpenAI：光滑四维庞加莱猜想被证否[pdf]",
+    "title": "OpenAI：光滑四维庞加莱猜想被证否[pdf]"
+  },
   "news:title:OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "115b672e2bdfb0cae223cbc33f6ad9d19ed31cc35e11587e319d4c0415767bad",
     "summary": "OpenAI的非营利机构以1670亿美元成为美国最大慈善机构",
     "title": "OpenAI的非营利机构以1670亿美元成为美国最大慈善机构"
+  },
+  "news:title:OpenAI’s annualized revenue reportedly hovers at $50B": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "adb42c84c6a70f05b01c5875aeab1ca44ffb96905fec9c05efbb656779322a13",
+    "summary": "OpenAI年化收入据报道徘徊在500亿美元左右",
+    "title": "OpenAI年化收入据报道徘徊在500亿美元左右"
+  },
+  "news:title:OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "48a45e6917d5a4202c9b47949ba045954cf52cea8262f73b6b89d7ef8a433f89",
+    "summary": "据报道GPT-6.2首秀令人失望后，OpenAI收入增速停滞",
+    "title": "据报道GPT-6.2首秀令人失望后，OpenAI收入增速停滞"
   },
   "news:title:Opinion | The Real Way A.I. Is Going to Ruin Our Lives": {
     "engine": "zh-v1",
@@ -1844,12 +2980,47 @@
     "summary": "公园委员将审议向SpaceX出售博卡奇卡公园",
     "title": "公园委员将审议向SpaceX出售博卡奇卡公园"
   },
-  "news:title:Prepping Goes Mainstream": {
+  "news:title:Pennsylvania Court Strikes Down Tesla-Only Limit on EV Direct-Sales Exception": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "b9142d1f202f3a2b972aa9059e9d496c05dfcd8b3c373f4fa8d28088548aab33",
-    "summary": "末日生存储备成为主流",
-    "title": "末日生存储备成为主流"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "22df6150102da8bb063e8c40c9a7324e52183ccdc62052b1d0746d4714d403f9",
+    "summary": "宾夕法尼亚法院推翻电动车直销例外中仅限特斯拉的限制",
+    "title": "宾夕法尼亚法院推翻电动车直销例外中仅限特斯拉的限制"
+  },
+  "news:title:Person shot by ICE officer in Texas amid scrutiny of immigration enforcement": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "380542ec0a91c51d164177ad80f3e08046a1ceb904b4f6acbd0d2bb49295262e",
+    "summary": "德州一人在移民执法争议中被ICE官员开枪击中",
+    "title": "德州一人在移民执法争议中被ICE官员开枪击中"
+  },
+  "news:title:Plane drops mashed potatoes and 'independence' leaflets over Havana": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1e679371c30848f3c48dd3144acedbf4ee128317e940acdccbffe74b3fd6cd58",
+    "summary": "飞机在哈瓦那上空投下土豆泥和“独立”传单",
+    "title": "飞机在哈瓦那上空投下土豆泥和“独立”传单"
+  },
+  "news:title:Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "0c3c1ea94fe85b26bdf1cecd80ef822ed1a410f25681e7899ea2a75559e95e0b",
+    "summary": "播客：马斯克在股东大会上让特斯拉律师紧张",
+    "title": "播客：马斯克在股东大会上让特斯拉律师紧张"
+  },
+  "news:title:Prediction: 2 Stocks That Will Be Worth More Than Anthropic 5 Years From Now": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c510f6b2b29d62b5a6b18e3f0f3437d0e08b70c93f33616ee69d1d8748415d99",
+    "summary": "预测：5年后市值将超过Anthropic的2只股票",
+    "title": "预测：5年后市值将超过Anthropic的2只股票"
+  },
+  "news:title:Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9da0bfe49b57e032eee1ad6739c8e0ccc0285f182a732c1ecbf42abb0014bd55",
+    "summary": "美国就英伟达与中国芯片举行听证前，卢特尼克压力加大",
+    "title": "美国就英伟达与中国芯片举行听证前，卢特尼克压力加大"
   },
   "news:title:Professor discusses the efforts underway to prepare for AI that can crack encryptions": {
     "engine": "zh-v1",
@@ -1865,12 +3036,12 @@
     "summary": "问答：Capital Group的“夜班守望”如何应对AI未知风险",
     "title": "问答：Capital Group的“夜班守望”如何应对AI未知风险"
   },
-  "news:title:Reinstated NVIDIA CEO Jensen Huang Publicly Testifies Over Spy Scandal - C-SPAN": {
+  "news:title:Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "710990830edc4891c9de0e96c28c590acdc40769e2a0e503251425b4c0137ba9",
-    "summary": "复职的英伟达CEO黄仁勋就间谍丑闻公开作证",
-    "title": "复职的英伟达CEO黄仁勋就间谍丑闻公开作证"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9c7e5e339fa356d82826783174e3e135db239bb6478b81b8b33028cb5c8382ec",
+    "summary": "量子股大涨的一周撞上OpenAI传闻，对比特币仍是利空",
+    "title": "量子股大涨的一周撞上OpenAI传闻，对比特币仍是利空"
   },
   "news:title:Russia Pushes Widely Dismissed Tale of French-British Plot": {
     "engine": "zh-v1",
@@ -1879,19 +3050,19 @@
     "summary": "俄罗斯推销被广泛驳斥的法英阴谋说法",
     "title": "俄罗斯推销被广泛驳斥的法英阴谋说法"
   },
-  "news:title:Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "152fae4e486892543322e0229d18af98c5c64e3a1482e7139dbf4641623e4dc2",
-    "summary": "俄罗斯袭击购物中心，致基辅陷入混乱的致命袭击潮",
-    "title": "俄罗斯袭击购物中心，致基辅陷入混乱的致命袭击潮"
-  },
   "news:title:Russia summons UK and French ambassadors over alleged Burnham-Macron call": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "62ac03458225fcf190280e687a8b9e28835dd053e7163fb8ba3744bcc4cbc479",
     "summary": "俄罗斯就所谓伯纳姆与马克龙通话传闻召见英法大使",
     "title": "俄罗斯就所谓伯纳姆与马克龙通话传闻召见英法大使"
+  },
+  "news:title:Russia's claims of Burnham-Macron call 'a new low', say UK and France": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "08b29439eccece6bd3c267adc8c58e71e688ae9f4251f0229eb783477751a043",
+    "summary": "英国和法国称俄罗斯关于伯纳姆-马克龙通话的说法“新低”",
+    "title": "英国和法国称俄罗斯关于伯纳姆-马克龙通话的说法“新低”"
   },
   "news:title:SHU Poll Finds Broad Concern About AI-Generated Political Content": {
     "engine": "zh-v1",
@@ -1900,6 +3071,13 @@
     "summary": "SHU民调发现公众普遍担忧AI生成的政治内容",
     "title": "SHU民调发现公众普遍担忧AI生成的政治内容"
   },
+  "news:title:Second US judge blocks Trump's plan to build giant arch": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d763f51f8cf2ecd99ca7a35583b0ec00899c4f513bbd5be0419bf665ca7e6aaa",
+    "summary": "美国第二位法官阻止特朗普建造巨型拱门的计划",
+    "title": "美国第二位法官阻止特朗普建造巨型拱门的计划"
+  },
   "news:title:Senate panel authorizes Lutnick subpoena if he skips hearing": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -1907,12 +3085,12 @@
     "summary": "参议院小组授权在卢特尼克缺席听证时传唤他",
     "title": "参议院小组授权在卢特尼克缺席听证时传唤他"
   },
-  "news:title:Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'": {
+  "news:title:She spent millions on her ex-husband and his family - then they brutally killed her": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "86ef7861d4ea645ffdd230e3cdd4d2df00151cf837d62df8efd0a7484923205e",
-    "summary": "沃伦参议员称特朗普持有英伟达股票是“巨大腐败丑闻”",
-    "title": "沃伦参议员称特朗普持有英伟达股票是“巨大腐败丑闻”"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "09f10d47f8a587c833392174a8690b8baaf59d37502ce2ddeb778b6d860d0845",
+    "summary": "她为前夫及其家人花了数百万，然后他们残忍杀害了她",
+    "title": "她为前夫及其家人花了数百万，然后他们残忍杀害了她"
   },
   "news:title:Slash's Ex-Wife Perla Wants Him to Open Guns N' Roses' Books to Determine If He Shortchanged Her": {
     "engine": "zh-v1",
@@ -1921,12 +3099,47 @@
     "summary": "Slash的前妻Perla希望他公开枪与玫瑰的账目，以确定是否少付了她钱",
     "title": "Slash的前妻Perla希望他公开枪与玫瑰的账目，以确定是否少付了她钱"
   },
+  "news:title:Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "21a820c59ed944b961d549c9b8a78d72766ca386ffadd0c96f43bef3b138a60c",
+    "summary": "小型飞机在哈瓦那上空撒传单，呼吁推翻古巴政府",
+    "title": "小型飞机在哈瓦那上空撒传单，呼吁推翻古巴政府"
+  },
+  "news:title:Somehow, Elon Musk’s USAID Disaster Has Become a Famous Comedian’s Problem": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2138dbf311d19e70436838e3882f6b2b0a7b6587ce9f1af4ff05f9faaa468f73",
+    "summary": "马斯克的USAID灾难不知怎么成了一位著名喜剧演员的麻烦",
+    "title": "马斯克的USAID灾难不知怎么成了一位著名喜剧演员的麻烦"
+  },
   "news:title:Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI?": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "892ca1904138b526473f8139e54aa911d211bf96657d764e5a84b0d994fa0d79",
     "summary": "艾拉妮丝·莫莉塞特如今选择没有感情的AI？",
     "title": "艾拉妮丝·莫莉塞特如今选择没有感情的AI？"
+  },
+  "news:title:SpaceX Falcon 9 rocket launches from Florida's Space Coast": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "b9e4a015423b9cf1c6496de521263f684c431d9ce18496a941ae3992e1d5338d",
+    "summary": "SpaceX猎鹰9号火箭从佛罗里达太空海岸发射",
+    "title": "SpaceX猎鹰9号火箭从佛罗里达太空海岸发射"
+  },
+  "news:title:SpaceX asks Cochise County to rezone another 600 acres for data center project": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "2866c195179f680d9856b9fad02ee07acdd34f9031dbe55df894dbfdbd27810b",
+    "summary": "SpaceX请求科奇斯县再为数据中心项目重新划定600英亩土地",
+    "title": "SpaceX请求科奇斯县再为数据中心项目重新划定600英亩土地"
+  },
+  "news:title:SpaceX launches Canadian radar-imaging satellites from Cape Canaveral": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "023e13afa60427a46b01e3695c738682fdd5d19aa9900340b1b6873a62024897",
+    "summary": "SpaceX从卡纳维拉尔角发射加拿大雷达成像卫星",
+    "title": "SpaceX从卡纳维拉尔角发射加拿大雷达成像卫星"
   },
   "news:title:Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.": {
     "engine": "zh-v1",
@@ -1949,12 +3162,26 @@
     "summary": "网络安全与AI担忧打压情绪，非农数据公布前股市承压",
     "title": "网络安全与AI担忧打压情绪，非农数据公布前股市承压"
   },
-  "news:title:Syrian Military Officers Killed in Incident in Saudi Arabia": {
+  "news:title:Supreme Court allows Fort Hood shooter’s execution to move forward": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "79807f69d7810e6d7bd53a99520b277297160efe5b4fcffe991f40ba90a8a517",
-    "summary": "叙利亚军官在沙特阿拉伯的事件中身亡",
-    "title": "叙利亚军官在沙特阿拉伯的事件中身亡"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "dc08601ead139373c2234edc4b63bf7523b46633eb950e8fe132432b120fd619",
+    "summary": "最高法院允许对胡德堡枪击案凶手执行死刑",
+    "title": "最高法院允许对胡德堡枪击案凶手执行死刑"
+  },
+  "news:title:TSMC adds $100B to Arizona factory because everyone is thirsty for chips": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "ae6165e3d57c28469015770ab0bb0bb213def7d1c85cc9b2907b6a000fbf34e8",
+    "summary": "台积电为亚利桑那工厂追加1000亿美元，因为大家都渴求芯片",
+    "title": "台积电为亚利桑那工厂追加1000亿美元，因为大家都渴求芯片"
+  },
+  "news:title:TSMC breaks ground on fifth Arizona chipmaking plant": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "932a3a7689a0c31dd9d6453939efcc03a18732b043156098c5dbf91f4b161269",
+    "summary": "台积电第五座亚利桑那芯片厂动工",
+    "title": "台积电第五座亚利桑那芯片厂动工"
   },
   "news:title:Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night": {
     "engine": "zh-v1",
@@ -1970,12 +3197,26 @@
     "summary": "受OpenAI报道影响，科技股期货下跌",
     "title": "受OpenAI报道影响，科技股期货下跌"
   },
+  "news:title:Tesla 2026.44.2.1 Rolls Out With Service Menu Redesign and SI Computer Rename - BASENOR": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "fa40903b35ec079b19a22bdbd74afd5470b8f0c14bdc006aca485a03d11e6ee5",
+    "summary": "特斯拉2026.44.2.1推送：服务菜单重新设计，SI计算机更名",
+    "title": "特斯拉2026.44.2.1推送：服务菜单重新设计，SI计算机更名"
+  },
   "news:title:Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "7ec41c11d7f24463ab1abbe63dd3baea48884fe4ac1cf3d8340098f3972ceca2",
     "summary": "2026特斯拉年度股东大会：尚无交易，但特斯拉与SpaceX合并看起来很近了",
     "title": "2026特斯拉年度股东大会：尚无交易，但特斯拉与SpaceX合并看起来很近了"
+  },
+  "news:title:Tesla Assisted Driving gets partial approval in China, but it’s still hands-on": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9d050b699eb0b096be81e43a0ba49eaf680da6e401ccc02c811f2c09be2f63f4",
+    "summary": "特斯拉辅助驾驶在中国获部分批准，但仍需手握方向盘",
+    "title": "特斯拉辅助驾驶在中国获部分批准，但仍需手握方向盘"
   },
   "news:title:Tesla At $425 Prices In Four Centuries Of Profit": {
     "engine": "zh-v1",
@@ -1991,6 +3232,27 @@
     "summary": "特斯拉CEO马斯克警告Cybercab的风险：“出租车生活很艰难”",
     "title": "特斯拉CEO马斯克警告Cybercab的风险：“出租车生活很艰难”"
   },
+  "news:title:Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "c6c1f9d66e913886b47629a720fe4bc50eea35ff7dd8f7cb28a47b2d801a7acd",
+    "summary": "特斯拉Cybercab本月晚些时候开始交付，但还有一件事没完成",
+    "title": "特斯拉Cybercab本月晚些时候开始交付，但还有一件事没完成"
+  },
+  "news:title:Tesla Raises Launch Series Model Y L Price by $2,000 to $63,990 - BASENOR": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "61deac5acc0123d980666e684dd1079efd3992520b0c96a6c0050c587a74d255",
+    "summary": "特斯拉Model Y L首发版涨价2000美元至63990美元",
+    "title": "特斯拉Model Y L首发版涨价2000美元至63990美元"
+  },
+  "news:title:Tesla Robotaxi expansion positively impacts blind teen": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9f882a529fecd6b430a622cb2ee7464d2cca83a5bca70b5ba16c50fad25b20bc",
+    "summary": "特斯拉Robotaxi扩张对一名盲人少年产生积极影响",
+    "title": "特斯拉Robotaxi扩张对一名盲人少年产生积极影响"
+  },
   "news:title:Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise": {
     "engine": "zh-v1",
     "generated_at": "2026-12-04T09:17:17+09:00",
@@ -2005,40 +3267,12 @@
     "summary": "特斯拉与SpaceX尚未合并：“我们无法保证会合并”",
     "title": "特斯拉与SpaceX尚未合并：“我们无法保证会合并”"
   },
-  "news:title:Tesla and SpaceX could merge by Christmas: Report": {
+  "news:title:Tesla expands Austin Robotaxi geofence to include major suburbs": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "d51e07c5032dcbad93328e09149cd77dfb8c6dbaf46e1eb20e356805d1dc2555",
-    "summary": "报道称特斯拉与SpaceX或在圣诞前合并",
-    "title": "报道称特斯拉与SpaceX或在圣诞前合并"
-  },
-  "news:title:Tesla could owe millions after judge tentatively finds it discriminated against Black workers": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "782f81e09e19b3bc8a6be0e24c39e962e409a3a577aa683a4bf8ab8edb270284",
-    "summary": "法官初步认定特斯拉歧视黑人员工，可能赔偿数百万美元",
-    "title": "法官初步认定特斯拉歧视黑人员工，可能赔偿数百万美元"
-  },
-  "news:title:Tesla firebomber pleads guilty as US Justice Dept. publishes full details": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e7d863cea1d1ce3ce679c4afeeb536651f0ff9db4da110930c1dca2dee32b5bc",
-    "summary": "特斯拉纵火者认罪，美国司法部公布完整细节",
-    "title": "特斯拉纵火者认罪，美国司法部公布完整细节"
-  },
-  "news:title:Tesla is losing its Fremont racism trial, and damages are uncapped": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "6b170ec3b626f9fbf823b936593afdbd23a5176191411c03ec581e305644d821",
-    "summary": "特斯拉Fremont种族歧视案败诉在即，赔偿无上限",
-    "title": "特斯拉Fremont种族歧视案败诉在即，赔偿无上限"
-  },
-  "news:title:Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain": {
-    "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "b3abc4a7d505df8f7aa3dd0717bb65655424e1883fa934116ec4f1e9c8066cc6",
-    "summary": "特斯拉为Cybercab改造服务中心，现有客户可能受影响",
-    "title": "特斯拉为Cybercab改造服务中心，现有客户可能受影响"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5e9557b7dba1c186c5f986447c8d732ecc22ddb8c0e8fbcfdee0712b9064c1f3",
+    "summary": "特斯拉扩大奥斯汀Robotaxi地理围栏，纳入主要郊区",
+    "title": "特斯拉扩大奥斯汀Robotaxi地理围栏，纳入主要郊区"
   },
   "news:title:Tesla leaves shareholders in the dark on potential SpaceX merger": {
     "engine": "zh-v1",
@@ -2054,12 +3288,19 @@
     "summary": "特斯拉可能让Cybertruck再多撑一段时间",
     "title": "特斯拉可能让Cybertruck再多撑一段时间"
   },
-  "news:title:Tesla reportedly kills AI4.5 chip, leaving cars with no next computer": {
+  "news:title:Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "9002ef2027b6969adc15e2ed5f286b6dc4b449fa4fda5bb288fafea0f8a1e3fc",
-    "summary": "据报特斯拉砍掉AI4.5芯片，汽车没有下一代电脑",
-    "title": "据报特斯拉砍掉AI4.5芯片，汽车没有下一代电脑"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "11a3c34200210b6129eb25f77de63cabc8e413de3f647743d598436f26f09396",
+    "summary": "特斯拉在中国推送辅助驾驶升级，实现监管突破",
+    "title": "特斯拉在中国推送辅助驾驶升级，实现监管突破"
+  },
+  "news:title:Tesla shareholders back Musk’s pay again as CalPERS, CalSTRS, NY fund vote no": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "32fa3434e77139950249cc11bad1fcca3af45f918b3544719055402db45847d0",
+    "summary": "CalPERS、CalSTRS和纽约基金投反对票，特斯拉股东仍再次支持马斯克薪酬",
+    "title": "CalPERS、CalSTRS和纽约基金投反对票，特斯拉股东仍再次支持马斯克薪酬"
   },
   "news:title:Tesla shareholders gather in Austin as Musk discusses SpaceX merger - Austin American-Statesman": {
     "engine": "zh-v1",
@@ -2075,6 +3316,13 @@
     "summary": "特斯拉将在中国推送辅助驾驶升级",
     "title": "特斯拉将在中国推送辅助驾驶升级"
   },
+  "news:title:Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "19084d42b4d1e00ce428a17e72407d757117889093bab6ed3cba940607679287",
+    "summary": "特斯拉Optimus V3机器人晚了8个月，马斯克仍不说何时亮相",
+    "title": "特斯拉Optimus V3机器人晚了8个月，马斯克仍不说何时亮相"
+  },
   "news:title:Tesla, Inc. Reports Voting Results from the Annual Meeting Held on December 3, 2026": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -2088,6 +3336,20 @@
     "src_hash": "f1f8c5b3071067da5abe06f24e64c142e9696aa66d96f6fe723ac22ecd828fbd",
     "summary": "特斯拉年底前与SpaceX合并？布莱克预测每股500美元，但SPCX或跌20%",
     "title": "特斯拉年底前与SpaceX合并？布莱克预测每股500美元，但SPCX或跌20%"
+  },
+  "news:title:Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "395444c0e7e7690bebc2addac09b1ff67a03e972332c182089cd43becfb86b27",
+    "summary": "特斯拉年会证明它需要SpaceX来救助",
+    "title": "特斯拉年会证明它需要SpaceX来救助"
+  },
+  "news:title:Tesla’s U.S. Sales Tanked In Q1. It Still Gained Market Share": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5d4a81471b4cd9083118f989838869261a9def2de8d339766c2a3b78b8e85fe2",
+    "summary": "特斯拉美国Q1销量大跌，但仍扩大了市场份额",
+    "title": "特斯拉美国Q1销量大跌，但仍扩大了市场份额"
   },
   "news:title:Tesla’s annual meeting covers everything under the sun — except what investors care about most": {
     "engine": "zh-v1",
@@ -2103,12 +3365,33 @@
     "summary": "美国国安局为后量子密码做准备的六个步骤",
     "title": "美国国安局为后量子密码做准备的六个步骤"
   },
+  "news:title:The Physician and the AI Mirror: Authority in the Age of Algorithms": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "66005e5b8d92a5ac0dbe82dd89fc8c6c7036da73f53bf48f91bb015eea62e1dc",
+    "summary": "医生与AI镜子：算法时代的权威",
+    "title": "医生与AI镜子：算法时代的权威"
+  },
   "news:title:The Questions We Need to Ask Elon Musk. Again and Again.": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "decea37cd0b9fab332dca195c0e785bd25a7d08b14d5b190d2ed7aa741470401",
     "summary": "我们需要一再向马斯克提出的问题",
     "title": "我们需要一再向马斯克提出的问题"
+  },
+  "news:title:The Tesla Semi Had This Reviewer Skeptical. Now He Thinks It’s A Game Changer": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "96b789590083029c4a5aa08b30450421a348c5492ddd3ece6d3064e64c320f7c",
+    "summary": "特斯拉Semi曾让这位评测者怀疑，如今他认为它能改变格局",
+    "title": "特斯拉Semi曾让这位评测者怀疑，如今他认为它能改变格局"
+  },
+  "news:title:The biggest revelations of Jensen Huang's week in Washington": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "6835ff1f4cac77927c763cada16af10af36a5f6843f470a0690b6c724a70d6d1",
+    "summary": "黄仁勋华盛顿一周的最大爆料",
+    "title": "黄仁勋华盛顿一周的最大爆料"
   },
   "news:title:Thursday Night Football: Chiefs stymie Rams 17-10": {
     "engine": "zh-v1",
@@ -2124,12 +3407,12 @@
     "summary": "在不到50个GPU小时内从零训练富有表现力的视频扩散世界模型",
     "title": "在不到50个GPU小时内从零训练富有表现力的视频扩散世界模型"
   },
-  "news:title:Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits": {
+  "news:title:Trump Visits TSMC Chip-Making Plant in Phoenix": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "3c4d00f6a6df02e738c12f6deb60e221e5811de59371b5a0a8b7ddff17c6b77f",
-    "summary": "特朗普暗示对黄仁勋的支持有限度",
-    "title": "特朗普暗示对黄仁勋的支持有限度"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8b7fdc470b26e2bb54e32cee23894a86f951440b44b012c65b241719f116877f",
+    "summary": "特朗普参观凤凰城台积电芯片工厂",
+    "title": "特朗普参观凤凰城台积电芯片工厂"
   },
   "news:title:Trump backs congressional investigation into Nvidia CEO Jensen Huang": {
     "engine": "zh-v1",
@@ -2138,6 +3421,13 @@
     "summary": "特朗普支持国会调查英伟达CEO黄仁勋",
     "title": "特朗普支持国会调查英伟达CEO黄仁勋"
   },
+  "news:title:Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "8652b97c849b32fa3ceeb8abc35b8c66338a2502fb10e1cfed17d934409be813",
+    "summary": "黄仁勋在国会受质询次日，特朗普为其辩护",
+    "title": "黄仁勋在国会受质询次日，特朗普为其辩护"
+  },
   "news:title:Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -2145,12 +3435,54 @@
     "summary": "经历英伟达负面新闻缠身的一周后，特朗普前往亚利桑那强调AI热潮带来的就业",
     "title": "经历英伟达负面新闻缠身的一周后，特朗普前往亚利桑那强调AI热潮带来的就业"
   },
+  "news:title:Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "52e218aa2fadc443e99db71d8242af2a3bccf2f1323e167ea8abe6d678a488c2",
+    "summary": "英伟达风波一周后，特朗普在亚利桑那强调AI热潮带来的就业",
+    "title": "英伟达风波一周后，特朗普在亚利桑那强调AI热潮带来的就业"
+  },
+  "news:title:Trump joins TSMC groundbreaking for Arizona chip campus": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "af73c93e384051c20822f1c63f378aff659eeb11401ba2fb87ce8740a66dce77",
+    "summary": "特朗普出席台积电亚利桑那芯片园区奠基仪式",
+    "title": "特朗普出席台积电亚利桑那芯片园区奠基仪式"
+  },
+  "news:title:Trump posthumously pardons jazz legend Billie Holiday": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "9cfcb75e604348688fb27e395c6840442bb420d3ba78615692a9385f50d50cb1",
+    "summary": "特朗普追授爵士传奇比莉·哈乐黛赦免",
+    "title": "特朗普追授爵士传奇比莉·哈乐黛赦免"
+  },
+  "news:title:Trump praises Lutnick amid Nvidia scrutiny": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "1190d35d91a6da3ee3abbf6fb0167c0e54fdac8111c590eebf000f69ca9e6318",
+    "summary": "英伟达受审视之际，特朗普称赞卢特尼克",
+    "title": "英伟达受审视之际，特朗普称赞卢特尼克"
+  },
   "news:title:Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "3eaa6802110828840b1babcde640d5bbfcb459062f62cebf3bd8281e1e875850",
     "summary": "特朗普将为台积电亚利桑那扩建项目动工，该项目是美国芯片制造推动的核心",
     "title": "特朗普将为台积电亚利桑那扩建项目动工，该项目是美国芯片制造推动的核心"
+  },
+  "news:title:Trump to rename national forest in California for John Wayne": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "bf2ec7d7c37b611b57ce45c58b59a43452298ccd811094c2e693b240fd53b1cc",
+    "summary": "特朗普将加州一处国家森林更名为约翰·韦恩森林",
+    "title": "特朗普将加州一处国家森林更名为约翰·韦恩森林"
+  },
+  "news:title:Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "be47dd2bd8df98012d28c0104fe4a3fa1aa7b8053653d44d956cb03cffe4b163",
+    "summary": "特朗普在里根图书馆演讲中为给他带来选举麻烦的外交政策辩护",
+    "title": "特朗普在里根图书馆演讲中为给他带来选举麻烦的外交政策辩护"
   },
   "news:title:Trump wants the Nvidia scandal to go away. Senate Republicans won’t let it.": {
     "engine": "zh-v1",
@@ -2180,6 +3512,13 @@
     "summary": "土耳其称其古代珍宝被盗，追回它们是她的工作",
     "title": "土耳其称其古代珍宝被盗，追回它们是她的工作"
   },
+  "news:title:UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "76ed43de460ba12019abe329302e48ee663f6660d32b1dc6e6b10c809ed78157",
+    "summary": "夏威夷大学马诺阿分校研究者用AI将液滴表面张力测量加快100倍",
+    "title": "夏威夷大学马诺阿分校研究者用AI将液滴表面张力测量加快100倍"
+  },
   "news:title:UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
@@ -2193,6 +3532,20 @@
     "src_hash": "cd3a560c07f0a820864398f805155ea28c039ef8d7a9183409f352b7e8661d94",
     "summary": "在华盛顿受到抨击，英伟达黄仁勋在中国获得同情",
     "title": "在华盛顿受到抨击，英伟达黄仁勋在中国获得同情"
+  },
+  "news:title:Utah vs. Texas Tech live updates: Utes, Red Raiders clash in 2026 Big 12 Championship Game": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "32883fc34e53b4a6e09c4835190f980c8231bd213cfe3f4ab807ab65c13815de",
+    "summary": "犹他对德州理工直播：2026年Big 12冠军赛",
+    "title": "犹他对德州理工直播：2026年Big 12冠军赛"
+  },
+  "news:title:WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "d713d3143cc8ba80c3554b812aacf3d202ed8200b3cd5a138c1dca9222d38da8",
+    "summary": "直击：特朗普在亚利桑那芯片工厂奠基仪式上讲话，英伟达正受审视",
+    "title": "直击：特朗普在亚利桑那芯片工厂奠基仪式上讲话，英伟达正受审视"
   },
   "news:title:Wall St futures retreat as OpenAI report rekindles AI concerns": {
     "engine": "zh-v1",
@@ -2208,12 +3561,19 @@
     "summary": "美国参议员质询英伟达CEO后，华尔街涨跌不一",
     "title": "美国参议员质询英伟达CEO后，华尔街涨跌不一"
   },
-  "news:title:WebGPU - Futhark on your GPU in your browser": {
+  "news:title:Wall Street records sharp drop as Nvidia sparks fresh AI worries": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-04T09:17:17+09:00",
-    "src_hash": "e4086b9aec21e0e40118c1e4215064a11f3e23a1c4d9840d3e3d9e4238e5728a",
-    "summary": "WebGPU：在浏览器的GPU上运行Futhark",
-    "title": "WebGPU：在浏览器的GPU上运行Futhark"
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "831ce01139b0992f70fc2e2013cc17b9dc0b7ea952c1a0369db486a09344a3dc",
+    "summary": "英伟达引发新一轮AI担忧，华尔街大幅下跌",
+    "title": "英伟达引发新一轮AI担忧，华尔街大幅下跌"
+  },
+  "news:title:Warren Buffett was buried in a small ceremony, his son tells the AP": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "35f0430e3c0173bb62b24e77eb3956f426f8af8eff495e930c75e964f9ca7859",
+    "summary": "沃伦·巴菲特在小型仪式中下葬，其子告诉美联社",
+    "title": "沃伦·巴菲特在小型仪式中下葬，其子告诉美联社"
   },
   "news:title:What has an AI company done now?! The quiz has the answer": {
     "engine": "zh-v1",
@@ -2229,12 +3589,33 @@
     "summary": "ARTEX是什么？为何这款AI黑客工具构成如此大的威胁？- ABC新闻",
     "title": "ARTEX是什么？为何这款AI黑客工具构成如此大的威胁？- ABC新闻"
   },
+  "news:title:What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "98162c1b8bdcf757a3de856e3ae564db0afe4d9e87200889f21ecb19a0bc2f78",
+    "summary": "什么是SpaceX的Starmind？马斯克把数据中心送上太空的计划",
+    "title": "什么是SpaceX的Starmind？马斯克把数据中心送上太空的计划"
+  },
+  "news:title:Which Loops Are Worth Keeping Humans In? Medical AI after REDMOD": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "84b6ad7ca5f5dc4f5b39e359f77ac0d3ca14f04c455dc9668c3f0cb8b1c189dd",
+    "summary": "哪些环节值得保留人工？REDMOD之后的医疗AI",
+    "title": "哪些环节值得保留人工？REDMOD之后的医疗AI"
+  },
   "news:title:Why AI’s Threat to Encryption Is Good News for Cybersecurity Stocks": {
     "engine": "zh-v1",
     "generated_at": "2026-12-05T09:20:52+09:00",
     "src_hash": "b46a9adf7e0de04e22c507a93485689851083647e82c9f3f0ad4c8d21776ef22",
     "summary": "为何AI对加密的威胁对网络安全股是好消息",
     "title": "为何AI对加密的威胁对网络安全股是好消息"
+  },
+  "news:title:Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "460248bdaf4479df5b2acc7b0429ed660122fdbd18ab962a84b3ca5fe0d1bbcf",
+    "summary": "委内瑞拉2024年总统选举获胜者埃德蒙多·冈萨雷斯回国",
+    "title": "委内瑞拉2024年总统选举获胜者埃德蒙多·冈萨雷斯回国"
   },
   "news:title:With Jensen Huang Back, Should You Buy Nvidia Before 2027?": {
     "engine": "zh-v1",
@@ -2249,6 +3630,20 @@
     "src_hash": "b682f78aab613be9f5a11f5d9315bf7e078be7ed65df31325c3c77702304d297",
     "summary": "经合组织警告：全球经济面临AI引发的市场崩盘和中东战争的冲击",
     "title": "经合组织警告：全球经济面临AI引发的市场崩盘和中东战争的冲击"
+  },
+  "news:title:Yo is back to remind us of a time when the internet was fun": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "5d7be2afb0e076d5f80fe73ad39b4effa4023fe0407e295980b522865dcdd1ee",
+    "summary": "Yo回归，让人想起互联网曾经很有趣的时代",
+    "title": "Yo回归，让人想起互联网曾经很有趣的时代"
+  },
+  "news:title:YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-06T09:20:40+09:00",
+    "src_hash": "a7640e0d035eaf541236e85a022a9494cbf3c395afe4b0c3a51afcd174d839eb",
+    "summary": "YouTube将在全平台取消AI生成音乐的收益，并推出声音深度伪造检测工具",
+    "title": "YouTube将在全平台取消AI生成音乐的收益，并推出声音深度伪造检测工具"
   },
   "news:title:Young Africans increasingly keen to study and work in China, report shows": {
     "engine": "zh-v1",
