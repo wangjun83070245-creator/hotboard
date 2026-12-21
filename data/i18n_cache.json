@@ -1257,8 +1257,8 @@
   },
   "news:id:7aaf3fb79a": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "2d016256a53f15d44fd599c8ddeb5476e1654363a112eade3cff4aa9df09ebe5",
+    "generated_at": "2026-12-21T09:27:26+09:00",
+    "src_hash": "9b555768781582c32c64073bf7220687f69d46ca0bd243ececb61fd215247194",
     "summary": "随着对其未来的疑虑增加，OpenAI 面临贷款方更苛刻的要求",
     "title": "随着对其未来的疑虑增加，OpenAI 面临贷款方更苛刻的要求"
   },
@@ -1660,6 +1660,13 @@
     "src_hash": "319bee78aab61ac61137af08b8b5464b7d8e5274bec6d2bdb0b667c10b1310df",
     "summary": "英伟达到2027年底的股价可能是多少",
     "title": "英伟达到2027年底的股价可能是多少"
+  },
+  "news:id:ac8e0ac86b": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:27:26+09:00",
+    "src_hash": "7999d7905e26055928a73c22b8ba372a0998ee67acec5b58f87f2b11c4855db2",
+    "summary": "特朗普称美国关于选举舞弊和外国干预的报告已提交",
+    "title": "特朗普称美国关于选举舞弊和外国干预的报告已提交"
   },
   "news:id:ad69c55627": {
     "engine": "zh-v1",
@@ -3343,8 +3350,8 @@
   },
   "news:title:OpenAI faces harsher demands from lenders as doubts about its future grow": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "2d016256a53f15d44fd599c8ddeb5476e1654363a112eade3cff4aa9df09ebe5",
+    "generated_at": "2026-12-21T09:27:26+09:00",
+    "src_hash": "9b555768781582c32c64073bf7220687f69d46ca0bd243ececb61fd215247194",
     "summary": "随着对其未来的疑虑增加，OpenAI 面临贷款方更苛刻的要求",
     "title": "随着对其未来的疑虑增加，OpenAI 面临贷款方更苛刻的要求"
   },
@@ -3914,6 +3921,13 @@
     "src_hash": "3c4850a69215dfff3fd1e190cd199b0bbe2af653ef5ba3f3f26a573cc7433a86",
     "summary": "特朗普称赞台积电在亚利桑那州的2650亿美元投资",
     "title": "特朗普称赞台积电在亚利桑那州的2650亿美元投资"
+  },
+  "news:title:Trump claims US report on election fraud and foreign interference submitted": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:27:26+09:00",
+    "src_hash": "7999d7905e26055928a73c22b8ba372a0998ee67acec5b58f87f2b11c4855db2",
+    "summary": "特朗普称美国关于选举舞弊和外国干预的报告已提交",
+    "title": "特朗普称美国关于选举舞弊和外国干预的报告已提交"
   },
   "news:title:Two-tesla field shifts exciton energies by a record amount in a layered semiconductor": {
     "engine": "zh-v1",
