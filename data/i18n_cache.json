@@ -583,6 +583,13 @@
     "summary": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
     "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI"
   },
+  "news:id:206e85e5dc": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "795e02726b64d84f3e1890920c770e351ce41eab395b4267f8230cfc88b5dd11",
+    "summary": "马斯克称 SpaceX 星舰推迟飞行是“谨慎之举”，考虑周一再尝试",
+    "title": "马斯克称 SpaceX 星舰推迟飞行是“谨慎之举”，考虑周一再尝试"
+  },
   "news:id:212e6aca53": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
@@ -641,8 +648,8 @@
   },
   "news:id:26163c6c59": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "8b0f617a4e639138124c62e37d72825591d38ab6d6f7fa919c8472d42df44bdd",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "17ddd14d11b6afbc7b1c85c33a4f2d8dd7fa694f03de34d2cb5abdfa10de0b0b",
     "summary": "NFL 综述：黑豹队揭穿孟加拉虎队；乌鸦队和钢人队以难看的平局收场",
     "title": "NFL 综述：黑豹队揭穿孟加拉虎队；乌鸦队和钢人队以难看的平局收场"
   },
@@ -716,12 +723,26 @@
     "summary": "年度国防法案六十多年来首次未能通过",
     "title": "年度国防法案六十多年来首次未能通过"
   },
+  "news:id:2e5b591b73": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "22f4e332195d903c782f903375b3c2ec6fc36b4fa62c97f1525082d158795864",
+    "summary": "特朗普称台积电的台湾芯片是“中国制造”",
+    "title": "特朗普称台积电的台湾芯片是“中国制造”"
+  },
   "news:id:2ec0196e99": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
     "src_hash": "e96a789c26bc76001fcde20ba4d9fd3113b41b89cebbbf2c27ef41074b9ce42a",
     "summary": "万斯在保守派大会上遭嘘，并点名起哄者",
     "title": "万斯在保守派大会上遭嘘，并点名起哄者"
+  },
+  "news:id:2ef24f0c93": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "e1d77ca2aa13c5c42af7e69ab905856b2343b4844e7380496b8feedc5fde381d",
+    "summary": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
+    "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因"
   },
   "news:id:2ff4214f7a": {
     "engine": "zh-v1",
@@ -968,6 +989,13 @@
     "summary": "美国制裁收紧，伊朗下令政府周二停摆以节约能源",
     "title": "美国制裁收紧，伊朗下令政府周二停摆以节约能源"
   },
+  "news:id:4e3d819618": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "f2760dbb95033a5499cbb231a75d24c7195615dbb1d46be69c021dfa1aad9f18",
+    "summary": "黑豹 45-20 孟加拉虎（2026年12月20日）比赛回顾",
+    "title": "黑豹 45-20 孟加拉虎（2026年12月20日）比赛回顾"
+  },
   "news:id:4f266257e7": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:20:45+09:00",
@@ -1080,12 +1108,26 @@
     "summary": "SpaceX 在第16次飞行双捕获任务前完成星舰巨型火箭堆叠（照片）",
     "title": "SpaceX 在第16次飞行双捕获任务前完成星舰巨型火箭堆叠（照片）"
   },
+  "news:id:630124c723": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "0e9da28ab74f97e207275ff063c8ed8651e773fd238280bd4909669db4c8723a",
+    "summary": "英伟达丑闻中，参议院一致通过 AI 芯片管制法律",
+    "title": "英伟达丑闻中，参议院一致通过 AI 芯片管制法律"
+  },
   "news:id:64066e838a": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
     "src_hash": "9d7ca34a7a35eb624de9b0fd2f777da7a1252d5e3d70498b32d9eeb1345e2822",
     "summary": "AI 购物真的能给小品牌带来销量吗？",
     "title": "AI 购物真的能给小品牌带来销量吗？"
+  },
+  "news:id:6648809d47": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c3a6dd7294d56e0df9271c0c71b01b6c1b8adda491dc961631d2120732d43d40",
+    "summary": "马斯克：“特斯拉自动驾驶太棒了。”乔·罗根刚刚给了 FSD 一场特斯拉从未付费的广告",
+    "title": "马斯克：“特斯拉自动驾驶太棒了。”乔·罗根刚刚给了 FSD 一场特斯拉从未付费的广告"
   },
   "news:id:668d828f0d": {
     "engine": "zh-v1",
@@ -1397,8 +1439,8 @@
   },
   "news:id:93e0504759": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "15e96fcc239f4f9559c95210449e22dfbeb44fba97be798cd70ee3f379fe9967",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "e8cefb9c81ee8e89ad09ed74f92a030313ebc0f4c11cdec32d15baf78122e1a5",
     "summary": "《比弗利娇妻》明星在蜜月期间从三层楼高处坠落",
     "title": "《比弗利娇妻》明星在蜜月期间从三层楼高处坠落"
   },
@@ -1486,6 +1528,13 @@
     "summary": "“我们非常看好”：马斯克的 SpaceX 获阿波罗重大信任票，440亿美元 AI 融资成形",
     "title": "“我们非常看好”：埃隆·马斯克的 SpaceX 获得阿波罗重大信任票，440亿美元 AI 融资交易正在成形"
   },
+  "news:id:9b78c6f883": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c565a95a7553d58310216daf14e1f04d0a9423da4130f8801aada38508656f77",
+    "summary": "教皇欢迎古巴释放囚犯和乌克兰停火的圣诞举措",
+    "title": "教皇欢迎古巴释放囚犯和乌克兰停火的圣诞举措"
+  },
   "news:id:9c28eca8d8": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:20:45+09:00",
@@ -1527,6 +1576,13 @@
     "src_hash": "7c417c10d3da2e60bc6ae6568c18cf1c7497ee4ace6215abf85a6f87f47d35a6",
     "summary": "金在英伟达丑闻中指责卢特尼克“出卖我们的国家安全”",
     "title": "金在英伟达丑闻中指责卢特尼克“出卖我们的国家安全”"
+  },
+  "news:id:a41e71573e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c44a4a1bd4e68652af58c8741884dee7696e8e3fa8e464b84527eb3185749f07",
+    "summary": "三星两款新耳机通过蓝牙认证：Galaxy Studio、Galaxy Buds Active即将登场",
+    "title": "三星两款新耳机通过蓝牙认证：头戴式 Galaxy Studio 和耳挂式 Galaxy Buds Active 即将登场"
   },
   "news:id:a4a7834109": {
     "engine": "zh-v1",
@@ -1646,6 +1702,13 @@
     "src_hash": "e0302c69405bfaa31f240eb1e8e9fc26eccac7e86782950f8ad77437df9ec105",
     "summary": "别按 Claude API 的价格付费",
     "title": "别按 Claude API 的价格付费"
+  },
+  "news:id:b4635b5b5c": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "541bb414476b61c4ec51af44ea6c076a54f0d30677e3a48eb179b95b60e8bed6",
+    "summary": "新规禁止美国参议员与工作人员发生性关系",
+    "title": "新规禁止美国参议员与工作人员发生性关系"
   },
   "news:id:b501e89739": {
     "engine": "zh-v1",
@@ -1787,6 +1850,13 @@
     "summary": "Cloudflare CEO 预警未来数年网安将大动荡，部分金融机构或因未及时修复漏洞蒙受重大损失",
     "title": "Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失"
   },
+  "news:id:cc53aa5650": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "4e6002808795bea0c620fef8b3b3674f870c62b6c9587a8acd29229665f5e64b",
+    "summary": "特斯拉获得 4000 万美元拨款，用于半导体研究和制造学习设施",
+    "title": "特斯拉获得 4000 万美元拨款，用于半导体研究和制造学习设施"
+  },
   "news:id:cd77f2136a": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
@@ -1807,6 +1877,13 @@
     "src_hash": "788e7be1b2b8236f4b5561fb249fa801ace0d165e35541065219b5d3baf9c6f1",
     "summary": "一场造成数十人死亡的矿难，此前工人们已警告数周",
     "title": "一场造成数十人死亡的矿难，此前工人们已警告数周"
+  },
+  "news:id:ceb998f318": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "3f39297c16fd8d743746b9b3083c9acc9451defb53502c6e2f7a758948fb7887",
+    "summary": "埃隆·马斯克以 600 亿美元收购 Cursor，但程序员却转而涌向 Claude",
+    "title": "埃隆·马斯克以 600 亿美元收购 Cursor，但程序员却转而涌向 Claude"
   },
   "news:id:cece30b965": {
     "engine": "zh-v1",
@@ -1838,8 +1915,8 @@
   },
   "news:id:d2b5a34eb3": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "dc2b6e943c03de74b0c044c07f4d1c9f483d15b83f95d29efd25f64559288d49",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "bbb406a1fdf1076379310d981411c9021a420d110b2ccb0a9d755d8a993bec7f",
     "summary": "特朗普忠实支持者约翰·麦肯蒂搅乱万斯的政治返乡之行",
     "title": "特朗普忠实支持者约翰·麦肯蒂搅乱万斯的政治返乡之行"
   },
@@ -2052,6 +2129,13 @@
     "src_hash": "1434367d95f937145beb5b3918bb9f7a56d77c27a6c43c7d268d04a26da11509",
     "summary": "外媒吐槽微软 365 Personal 订阅“涨价又缩水”，“独家优惠价”实为两年前标准价",
     "title": "外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价"
+  },
+  "news:id:eaa0ed7b7e": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "eb9b890eb6eb279a59ef9ab4c09abcda71135640e832501688c2d1870f3df41b",
+    "summary": "以色列：内塔尼亚胡号召的极右翼暴力抗议后，加迪·艾森科特“不会屈服”",
+    "title": "以色列：内塔尼亚胡号召的极右翼暴力抗议后，加迪·艾森科特“不会屈服”"
   },
   "news:id:ed2dfa1b87": {
     "engine": "zh-v1",
@@ -2346,6 +2430,13 @@
     "src_hash": "788e7be1b2b8236f4b5561fb249fa801ace0d165e35541065219b5d3baf9c6f1",
     "summary": "一场造成数十人死亡的矿难，此前工人们已警告数周",
     "title": "一场造成数十人死亡的矿难，此前工人们已警告数周"
+  },
+  "news:title:A new rule bans sexual relations between U.S. senators and staff": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "541bb414476b61c4ec51af44ea6c076a54f0d30677e3a48eb179b95b60e8bed6",
+    "summary": "新规禁止美国参议员与工作人员发生性关系",
+    "title": "新规禁止美国参议员与工作人员发生性关系"
   },
   "news:title:A storm sweeping the country could disrupt Christmas travel": {
     "engine": "zh-v1",
@@ -2655,6 +2746,13 @@
     "summary": "埃隆·马斯克预测 SpaceX 到2027年年度经常性收入最高可达1万亿美元，这对投资者意味着什么",
     "title": "埃隆·马斯克预测 SpaceX 到2027年年度经常性收入最高可达1万亿美元，这对投资者意味着什么"
   },
+  "news:title:Elon Musk acquired Cursor for 60 billion USD, yet programmers turned around and flocked to Claude.": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "3f39297c16fd8d743746b9b3083c9acc9451defb53502c6e2f7a758948fb7887",
+    "summary": "埃隆·马斯克以 600 亿美元收购 Cursor，但程序员却转而涌向 Claude",
+    "title": "埃隆·马斯克以 600 亿美元收购 Cursor，但程序员却转而涌向 Claude"
+  },
   "news:title:Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:20:45+09:00",
@@ -2921,6 +3019,13 @@
     "summary": "英伟达股价在2027年前以137美元算捡便宜吗？估值怎么说",
     "title": "英伟达股价在2027年前以137美元算捡便宜吗？估值怎么说"
   },
+  "news:title:Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "eb9b890eb6eb279a59ef9ab4c09abcda71135640e832501688c2d1870f3df41b",
+    "summary": "以色列：内塔尼亚胡号召的极右翼暴力抗议后，加迪·艾森科特“不会屈服”",
+    "title": "以色列：内塔尼亚胡号召的极右翼暴力抗议后，加迪·艾森科特“不会屈服”"
+  },
   "news:title:Israeli PM Eisenkot says government 'will not surrender' after protests turn violent": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
@@ -2951,8 +3056,8 @@
   },
   "news:title:John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "dc2b6e943c03de74b0c044c07f4d1c9f483d15b83f95d29efd25f64559288d49",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "bbb406a1fdf1076379310d981411c9021a420d110b2ccb0a9d755d8a993bec7f",
     "summary": "特朗普忠实支持者约翰·麦肯蒂搅乱万斯的政治返乡之行",
     "title": "特朗普忠实支持者约翰·麦肯蒂搅乱万斯的政治返乡之行"
   },
@@ -3061,12 +3166,26 @@
     "summary": "马斯克计划在设计改版中从 X 主信息流移除互动数据（XLK）",
     "title": "马斯克计划在设计改版中从 X 主信息流移除互动数据（XLK）"
   },
+  "news:title:Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "795e02726b64d84f3e1890920c770e351ce41eab395b4267f8230cfc88b5dd11",
+    "summary": "马斯克称 SpaceX 星舰推迟飞行是“谨慎之举”，考虑周一再尝试",
+    "title": "马斯克称 SpaceX 星舰推迟飞行是“谨慎之举”，考虑周一再尝试"
+  },
   "news:title:Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:20:45+09:00",
     "src_hash": "ff5a9f16a2760b38fa931321ee4a89501c2b725082597f0248ced1c808960935",
     "summary": "马斯克：搭载 AI4 的二手 Model S 或 X “最终会超过原价”，特斯拉交付量下滑需要这一点",
     "title": "马斯克：搭载 AI4 的二手 Model S 或 X “最终会超过原价”，特斯拉交付量下滑需要这一点"
+  },
+  "news:title:Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c3a6dd7294d56e0df9271c0c71b01b6c1b8adda491dc961631d2120732d43d40",
+    "summary": "马斯克：“特斯拉自动驾驶太棒了。”乔·罗根刚刚给了 FSD 一场特斯拉从未付费的广告",
+    "title": "马斯克：“特斯拉自动驾驶太棒了。”乔·罗根刚刚给了 FSD 一场特斯拉从未付费的广告"
   },
   "news:title:Musk’s SpaceX Share Gift to Kids Looks Like “About a $20 Billion Philanthropic Gift.” SpaceX Holders Cover Part of It": {
     "engine": "zh-v1",
@@ -3084,8 +3203,8 @@
   },
   "news:title:NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "8b0f617a4e639138124c62e37d72825591d38ab6d6f7fa919c8472d42df44bdd",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "17ddd14d11b6afbc7b1c85c33a4f2d8dd7fa694f03de34d2cb5abdfa10de0b0b",
     "summary": "NFL 综述：黑豹队揭穿孟加拉虎队；乌鸦队和钢人队以难看的平局收场",
     "title": "NFL 综述：黑豹队揭穿孟加拉虎队；乌鸦队和钢人队以难看的平局收场"
   },
@@ -3278,6 +3397,13 @@
     "summary": "Oxa NexSys 物理 AI 成为首个获得德国南德TÜV安全认证的系统",
     "title": "Oxa NexSys 物理 AI 成为首个获得德国南德TÜV安全认证的系统"
   },
+  "news:title:Panthers 45-20 Bengals (Dec 20, 2026) Game Recap": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "f2760dbb95033a5499cbb231a75d24c7195615dbb1d46be69c021dfa1aad9f18",
+    "summary": "黑豹 45-20 孟加拉虎（2026年12月20日）比赛回顾",
+    "title": "黑豹 45-20 孟加拉虎（2026年12月20日）比赛回顾"
+  },
   "news:title:Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:20:45+09:00",
@@ -3298,6 +3424,13 @@
     "src_hash": "ee7e32c1819a84d5bdbcbc19230a7b9d843e6f9f1fb92e5c758b9a470aa24cec",
     "summary": "从太空可以看到埃隆·马斯克数据中心的污染……",
     "title": "从太空可以看到埃隆·马斯克数据中心的污染……"
+  },
+  "news:title:Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c565a95a7553d58310216daf14e1f04d0a9423da4130f8801aada38508656f77",
+    "summary": "教皇欢迎古巴释放囚犯和乌克兰停火的圣诞举措",
+    "title": "教皇欢迎古巴释放囚犯和乌克兰停火的圣诞举措"
   },
   "news:title:Propellant-system leak causes scrub of Starship Flight 16": {
     "engine": "zh-v1",
@@ -3424,6 +3557,13 @@
     "src_hash": "fd581b301dc11475ecd581b395dc57fc42e43e2852f574b8114ef8209e20daf3",
     "summary": "参议院确认 100 多名特朗普提名人，这是共和党多数派最后的举动之一",
     "title": "参议院确认 100 多名特朗普提名人，这是共和党多数派最后的举动之一"
+  },
+  "news:title:Senate unanimously passes AI chip control laws amid Nvidia scandal": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "0e9da28ab74f97e207275ff063c8ed8651e773fd238280bd4909669db4c8723a",
+    "summary": "英伟达丑闻中，参议院一致通过 AI 芯片管制法律",
+    "title": "英伟达丑闻中，参议院一致通过 AI 芯片管制法律"
   },
   "news:title:Serbia seeks international help investigating factory blast amid reports of Russian involvement": {
     "engine": "zh-v1",
@@ -3635,6 +3775,13 @@
     "summary": "特斯拉应用为 Cybercab 车主提供类似 Banish 的下车方式",
     "title": "特斯拉应用为 Cybercab 车主提供类似 Banish 的下车方式"
   },
+  "news:title:Tesla gets $40M grant for semiconductor research, fabrication learning facility": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "4e6002808795bea0c620fef8b3b3674f870c62b6c9587a8acd29229665f5e64b",
+    "summary": "特斯拉获得 4000 万美元拨款，用于半导体研究和制造学习设施",
+    "title": "特斯拉获得 4000 万美元拨款，用于半导体研究和制造学习设施"
+  },
   "news:title:Tesla improved texting in your car with Grok, but SpaceX just made it even better": {
     "engine": "zh-v1",
     "generated_at": "2026-12-21T09:23:42+09:00",
@@ -3753,6 +3900,13 @@
     "src_hash": "81642c66b00811c8088d7a4cd9e9411a0fb74b2db520730a209a64988b11fe73",
     "summary": "民主党领袖对美国向以色列运送60亿美元武器的计划“震怒”",
     "title": "民主党领袖对美国向以色列运送60亿美元武器的计划“震怒”"
+  },
+  "news:title:Trump Calls TSMC’s Taiwan Chips “Made in China”": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "22f4e332195d903c782f903375b3c2ec6fc36b4fa62c97f1525082d158795864",
+    "summary": "特朗普称台积电的台湾芯片是“中国制造”",
+    "title": "特朗普称台积电的台湾芯片是“中国制造”"
   },
   "news:title:Trump applauds $265 billion TSMC investment in Arizona": {
     "engine": "zh-v1",
@@ -3931,8 +4085,8 @@
   },
   "news:title:‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon": {
     "engine": "zh-v1",
-    "generated_at": "2026-12-21T09:23:42+09:00",
-    "src_hash": "15e96fcc239f4f9559c95210449e22dfbeb44fba97be798cd70ee3f379fe9967",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "e8cefb9c81ee8e89ad09ed74f92a030313ebc0f4c11cdec32d15baf78122e1a5",
     "summary": "《比弗利娇妻》明星在蜜月期间从三层楼高处坠落",
     "title": "《比弗利娇妻》明星在蜜月期间从三层楼高处坠落"
   },
@@ -3963,6 +4117,13 @@
     "src_hash": "38961c971604b038217ba9fdbce1480d599f5c3c1f3873910610d5751b356ec8",
     "summary": "三星两款新 Galaxy Watch 曝光，有望首次支持 5G 网络",
     "title": "三星两款新 Galaxy Watch 曝光，有望首次支持 5G 网络"
+  },
+  "news:title:三星两款新耳机通过蓝牙认证：头戴式 Galaxy Studio 和耳挂式 Galaxy Buds Active 即将登场": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "c44a4a1bd4e68652af58c8741884dee7696e8e3fa8e464b84527eb3185749f07",
+    "summary": "三星两款新耳机通过蓝牙认证：Galaxy Studio、Galaxy Buds Active即将登场",
+    "title": "三星两款新耳机通过蓝牙认证：头戴式 Galaxy Studio 和耳挂式 Galaxy Buds Active 即将登场"
   },
   "news:title:发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟": {
     "engine": "zh-v1",
@@ -4117,6 +4278,13 @@
     "src_hash": "b13237cbcbdf03e1ff75721f181de5cd0b922987cc0abd7166541d490b651eb9",
     "summary": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
     "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”"
+  },
+  "news:title:问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因": {
+    "engine": "zh-v1",
+    "generated_at": "2026-12-21T09:25:40+09:00",
+    "src_hash": "e1d77ca2aa13c5c42af7e69ab905856b2343b4844e7380496b8feedc5fde381d",
+    "summary": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
+    "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因"
   },
   "news:title:非官方《GTA 6》项目 Vodka 推出 0.8 大版本，让 PC 平台调用 PS5 Pro 画质配置选项": {
     "engine": "zh-v1",
